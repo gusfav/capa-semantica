@@ -1,0 +1,10 @@
+duckdb
+pandas
+rdflib
+python-docx
+streamlit
+langchain
+langgraph
+langchain-openai
+python-dotenv
+neo4j

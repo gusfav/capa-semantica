@@ -1,0 +1,30 @@
+@prefix ex: <http://example.com/semantic-layer#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:OverdueDebt a ex:BusinessConcept ;
+    rdfs:label "deuda vencida" ;
+    ex:hasSynonym "morosidad" ;
+    ex:hasSynonym "saldo impago vencido" ;
+    ex:businessDefinition "Facturas impagas cuya fecha de vencimiento es anterior a la fecha actual. Se deben excluir facturas en plan de pago." ;
+    ex:sqlRule "i.status = 'UNPAID' AND i.due_date < CURRENT_DATE AND i.payment_plan_flag = false" ;
+    ex:mapsToTable "invoices" ;
+    ex:mapsToColumn "status" ;
+    ex:mapsToColumn "due_date" ;
+    ex:mapsToColumn "payment_plan_flag" ;
+    ex:mapsToColumn "amount" .
+
+ex:ResidentialCustomer a ex:BusinessConcept ;
+    rdfs:label "cliente residencial" ;
+    ex:hasSynonym "clientes residenciales" ;
+    ex:businessDefinition "Cliente perteneciente al segmento residencial." ;
+    ex:sqlRule "c.customer_type = 'RESIDENTIAL'" ;
+    ex:mapsToTable "customers" ;
+    ex:mapsToColumn "customer_type" .
+
+ex:ActiveCustomer a ex:BusinessConcept ;
+    rdfs:label "cliente activo" ;
+    ex:hasSynonym "clientes activos" ;
+    ex:businessDefinition "Cliente cuyo estado comercial se encuentra activo." ;
+    ex:sqlRule "c.status = 'ACTIVE'" ;
+    ex:mapsToTable "customers" ;
+    ex:mapsToColumn "status" .

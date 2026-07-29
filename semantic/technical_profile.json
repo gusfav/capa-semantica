@@ -1,0 +1,183 @@
+{
+  "tables": [
+    {
+      "table": "customers",
+      "row_count": 4,
+      "columns": [
+        {
+          "name": "customer_id",
+          "data_type": "BIGINT",
+          "null_count": 0,
+          "distinct_count": 4,
+          "sample_values": [
+            1,
+            4,
+            3,
+            2
+          ],
+          "min_value": 1,
+          "max_value": 4,
+          "comment": "Identificador único del cliente, de tipo BIGINT.",
+          "data_quality_note": "No se encuentran valores nulos y todos los valores son distintos.",
+          "semantic_hint": "Identificador técnico."
+        },
+        {
+          "name": "customer_name",
+          "data_type": "VARCHAR",
+          "null_count": 0,
+          "distinct_count": 4,
+          "sample_values": [
+            "Juan Perez",
+            "Cliente Inactivo",
+            "Ana Gomez",
+            "Empresa Norte"
+          ],
+          "min_value": "Ana Gomez",
+          "max_value": "Juan Perez",
+          "comment": "Nombre del cliente, de tipo VARCHAR.",
+          "data_quality_note": "No se encuentran valores nulos y todos los valores son distintos.",
+          "semantic_hint": "Nombre del cliente."
+        },
+        {
+          "name": "customer_type",
+          "data_type": "VARCHAR",
+          "null_count": 0,
+          "distinct_count": 2,
+          "sample_values": [
+            "RESIDENTIAL",
+            "COMMERCIAL"
+          ],
+          "min_value": "COMMERCIAL",
+          "max_value": "RESIDENTIAL",
+          "comment": "Tipo de cliente, puede ser RESIDENTIAL o COMMERCIAL, de tipo VARCHAR.",
+          "data_quality_note": "No se encuentran valores nulos y hay dos tipos distintos.",
+          "semantic_hint": "Categoría del cliente, inferida."
+        },
+        {
+          "name": "status",
+          "data_type": "VARCHAR",
+          "null_count": 0,
+          "distinct_count": 2,
+          "sample_values": [
+            "INACTIVE",
+            "ACTIVE"
+          ],
+          "min_value": "ACTIVE",
+          "max_value": "INACTIVE",
+          "comment": "Estado del cliente, puede ser ACTIVE o INACTIVE, de tipo VARCHAR.",
+          "data_quality_note": "No se encuentran valores nulos y hay dos estados distintos.",
+          "semantic_hint": "Estado del cliente, inferida."
+        }
+      ],
+      "table_comment": "Tabla que almacena información sobre los clientes."
+    },
+    {
+      "table": "invoices",
+      "row_count": 6,
+      "columns": [
+        {
+          "name": "invoice_id",
+          "data_type": "BIGINT",
+          "null_count": 0,
+          "distinct_count": 6,
+          "sample_values": [
+            101,
+            106,
+            103,
+            102,
+            104
+          ],
+          "min_value": 101,
+          "max_value": 106,
+          "comment": "Identificador único de la factura.",
+          "data_quality_note": "No contiene valores nulos y todos los valores son distintos.",
+          "semantic_hint": "Identificador técnico."
+        },
+        {
+          "name": "customer_id",
+          "data_type": "BIGINT",
+          "null_count": 0,
+          "distinct_count": 4,
+          "sample_values": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "min_value": 1,
+          "max_value": 4,
+          "comment": "Identificador del cliente asociado a la factura.",
+          "data_quality_note": "No contiene valores nulos y tiene un número limitado de valores distintos.",
+          "semantic_hint": "Identificador técnico."
+        },
+        {
+          "name": "amount",
+          "data_type": "BIGINT",
+          "null_count": 0,
+          "distinct_count": 6,
+          "sample_values": [
+            3000,
+            9000,
+            20000,
+            7000,
+            5000
+          ],
+          "min_value": 3000,
+          "max_value": 20000,
+          "comment": "Monto total de la factura.",
+          "data_quality_note": "No contiene valores nulos y todos los valores son distintos.",
+          "semantic_hint": "Posible pista semántica: monto."
+        },
+        {
+          "name": "status",
+          "data_type": "VARCHAR",
+          "null_count": 0,
+          "distinct_count": 2,
+          "sample_values": [
+            "PAID",
+            "UNPAID"
+          ],
+          "min_value": "PAID",
+          "max_value": "UNPAID",
+          "comment": "Estado de la factura, indicando si ha sido pagada o no.",
+          "data_quality_note": "No contiene valores nulos y tiene dos valores distintos.",
+          "semantic_hint": "Posible pista semántica: estado."
+        },
+        {
+          "name": "due_date",
+          "data_type": "DATE",
+          "null_count": 0,
+          "distinct_count": 6,
+          "sample_values": [
+            "2026-04-15",
+            "2026-05-05",
+            "2026-05-10",
+            "2026-07-10",
+            "2026-04-01"
+          ],
+          "min_value": "2026-04-01",
+          "max_value": "2026-07-10",
+          "comment": "Fecha de vencimiento de la factura.",
+          "data_quality_note": "No contiene valores nulos y todos los valores son distintos.",
+          "semantic_hint": "Posible pista semántica: fecha."
+        },
+        {
+          "name": "payment_plan_flag",
+          "data_type": "BOOLEAN",
+          "null_count": 0,
+          "distinct_count": 2,
+          "sample_values": [
+            false,
+            true
+          ],
+          "min_value": false,
+          "max_value": true,
+          "comment": "Indica si la factura está asociada a un plan de pago.",
+          "data_quality_note": "No contiene valores nulos y tiene dos valores distintos.",
+          "semantic_hint": "Posible pista semántica: booleano que indica estado."
+        }
+      ],
+      "table_comment": "Tabla que almacena información sobre facturas emitidas."
+    }
+  ]
+}

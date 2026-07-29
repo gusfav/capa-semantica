@@ -1,0 +1,124 @@
+
+@prefix ex: <http://example.com/semantic-layer#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+ex:Table_customers a ex:Table ;
+  rdfs:label "customers" ;
+  ex:tableComment "Tabla que almacena información sobre los clientes." ;
+  ex:rowCount "4"^^xsd:integer .
+
+ex:Column_customers_customer_id a ex:Column ;
+  rdfs:label "customer_id" ;
+  ex:belongsToTable ex:Table_customers ;
+  ex:dataType "BIGINT" ;
+  ex:columnComment "Identificador único del cliente, de tipo BIGINT." ;
+  ex:dataQualityNote "No se encuentran valores nulos y todos los valores son distintos." ;
+  ex:semanticHint "Identificador técnico." ;
+  ex:nullCount "0"^^xsd:integer ;
+  ex:distinctCount "4"^^xsd:integer ;
+  ex:sampleValues "1, 4, 3, 2" .
+
+ex:Column_customers_customer_name a ex:Column ;
+  rdfs:label "customer_name" ;
+  ex:belongsToTable ex:Table_customers ;
+  ex:dataType "VARCHAR" ;
+  ex:columnComment "Nombre del cliente, de tipo VARCHAR." ;
+  ex:dataQualityNote "No se encuentran valores nulos y todos los valores son distintos." ;
+  ex:semanticHint "Nombre del cliente." ;
+  ex:nullCount "0"^^xsd:integer ;
+  ex:distinctCount "4"^^xsd:integer ;
+  ex:sampleValues "Juan Perez, Cliente Inactivo, Ana Gomez, Empresa Norte" .
+
+ex:Column_customers_customer_type a ex:Column ;
+  rdfs:label "customer_type" ;
+  ex:belongsToTable ex:Table_customers ;
+  ex:dataType "VARCHAR" ;
+  ex:columnComment "Tipo de cliente, puede ser RESIDENTIAL o COMMERCIAL, de tipo VARCHAR." ;
+  ex:dataQualityNote "No se encuentran valores nulos y hay dos tipos distintos." ;
+  ex:semanticHint "Categoría del cliente, inferida." ;
+  ex:nullCount "0"^^xsd:integer ;
+  ex:distinctCount "2"^^xsd:integer ;
+  ex:sampleValues "RESIDENTIAL, COMMERCIAL" .
+
+ex:Column_customers_status a ex:Column ;
+  rdfs:label "status" ;
+  ex:belongsToTable ex:Table_customers ;
+  ex:dataType "VARCHAR" ;
+  ex:columnComment "Estado del cliente, puede ser ACTIVE o INACTIVE, de tipo VARCHAR." ;
+  ex:dataQualityNote "No se encuentran valores nulos y hay dos estados distintos." ;
+  ex:semanticHint "Estado del cliente, inferida." ;
+  ex:nullCount "0"^^xsd:integer ;
+  ex:distinctCount "2"^^xsd:integer ;
+  ex:sampleValues "INACTIVE, ACTIVE" .
+
+ex:Table_invoices a ex:Table ;
+  rdfs:label "invoices" ;
+  ex:tableComment "Tabla que almacena información sobre facturas emitidas." ;
+  ex:rowCount "6"^^xsd:integer .
+
+ex:Column_invoices_invoice_id a ex:Column ;
+  rdfs:label "invoice_id" ;
+  ex:belongsToTable ex:Table_invoices ;
+  ex:dataType "BIGINT" ;
+  ex:columnComment "Identificador único de la factura." ;
+  ex:dataQualityNote "No contiene valores nulos y todos los valores son distintos." ;
+  ex:semanticHint "Identificador técnico." ;
+  ex:nullCount "0"^^xsd:integer ;
+  ex:distinctCount "6"^^xsd:integer ;
+  ex:sampleValues "101, 106, 103, 102, 104" .
+
+ex:Column_invoices_customer_id a ex:Column ;
+  rdfs:label "customer_id" ;
+  ex:belongsToTable ex:Table_invoices ;
+  ex:dataType "BIGINT" ;
+  ex:columnComment "Identificador del cliente asociado a la factura." ;
+  ex:dataQualityNote "No contiene valores nulos y tiene un número limitado de valores distintos." ;
+  ex:semanticHint "Identificador técnico." ;
+  ex:nullCount "0"^^xsd:integer ;
+  ex:distinctCount "4"^^xsd:integer ;
+  ex:sampleValues "1, 2, 4, 3" .
+
+ex:Column_invoices_amount a ex:Column ;
+  rdfs:label "amount" ;
+  ex:belongsToTable ex:Table_invoices ;
+  ex:dataType "BIGINT" ;
+  ex:columnComment "Monto total de la factura." ;
+  ex:dataQualityNote "No contiene valores nulos y todos los valores son distintos." ;
+  ex:semanticHint "Posible pista semántica: monto." ;
+  ex:nullCount "0"^^xsd:integer ;
+  ex:distinctCount "6"^^xsd:integer ;
+  ex:sampleValues "3000, 9000, 20000, 7000, 5000" .
+
+ex:Column_invoices_status a ex:Column ;
+  rdfs:label "status" ;
+  ex:belongsToTable ex:Table_invoices ;
+  ex:dataType "VARCHAR" ;
+  ex:columnComment "Estado de la factura, indicando si ha sido pagada o no." ;
+  ex:dataQualityNote "No contiene valores nulos y tiene dos valores distintos." ;
+  ex:semanticHint "Posible pista semántica: estado." ;
+  ex:nullCount "0"^^xsd:integer ;
+  ex:distinctCount "2"^^xsd:integer ;
+  ex:sampleValues "PAID, UNPAID" .
+
+ex:Column_invoices_due_date a ex:Column ;
+  rdfs:label "due_date" ;
+  ex:belongsToTable ex:Table_invoices ;
+  ex:dataType "DATE" ;
+  ex:columnComment "Fecha de vencimiento de la factura." ;
+  ex:dataQualityNote "No contiene valores nulos y todos los valores son distintos." ;
+  ex:semanticHint "Posible pista semántica: fecha." ;
+  ex:nullCount "0"^^xsd:integer ;
+  ex:distinctCount "6"^^xsd:integer ;
+  ex:sampleValues "2026-04-15, 2026-05-05, 2026-05-10, 2026-07-10, 2026-04-01" .
+
+ex:Column_invoices_payment_plan_flag a ex:Column ;
+  rdfs:label "payment_plan_flag" ;
+  ex:belongsToTable ex:Table_invoices ;
+  ex:dataType "BOOLEAN" ;
+  ex:columnComment "Indica si la factura está asociada a un plan de pago." ;
+  ex:dataQualityNote "No contiene valores nulos y tiene dos valores distintos." ;
+  ex:semanticHint "Posible pista semántica: booleano que indica estado." ;
+  ex:nullCount "0"^^xsd:integer ;
+  ex:distinctCount "2"^^xsd:integer ;
+  ex:sampleValues "False, True" .
+

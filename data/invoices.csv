@@ -1,0 +1,7 @@
+invoice_id,customer_id,amount,status,due_date,payment_plan_flag
+101,1,10000,UNPAID,2026-05-10,false
+102,1,5000,PAID,2026-05-20,false
+103,2,20000,UNPAID,2026-05-05,false
+104,3,7000,UNPAID,2026-07-10,false
+105,3,3000,UNPAID,2026-04-01,true
+106,4,9000,UNPAID,2026-04-15,false

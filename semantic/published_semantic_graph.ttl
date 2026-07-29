@@ -1,0 +1,1498 @@
+
+@prefix ex: <http://example.com/semantic-layer#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+ex:Deuda a ex:StandardBusinessConcept ;
+  rdfs:label "deuda" ;
+  ex:businessDefinition "Reconocer exposición total en los cuatro bancos y evitar comunicaciones o acuerdos contradictorios." .
+
+ex:Cliente a ex:StandardBusinessConcept ;
+  rdfs:label "cliente" ;
+  ex:businessDefinition "La unidad de decisión es el cliente y su exposición, aunque la registración legal continúe por contrato y banco." .
+
+ex:Mora a ex:StandardBusinessConcept ;
+  rdfs:label "mora" ;
+  ex:businessDefinition "Estado de una deuda que ha superado el plazo de pago establecido y se encuentra en un periodo de retraso significativo." .
+
+ex:Derivacion a ex:StandardBusinessConcept ;
+  rdfs:label "derivación" ;
+  ex:businessDefinition "Proceso mediante el cual un caso es trasladado a la autoridad judicial para su resolución, generalmente por incumplimiento de obligaciones." .
+
+ex:Agencia a ex:StandardBusinessConcept ;
+  rdfs:label "agencia" ;
+  ex:businessDefinition "Entidades que actúan en representación de la compañía para gestionar cobranzas, negociaciones o servicios relacionados." .
+
+ex:Reclamo a ex:StandardBusinessConcept ;
+  rdfs:label "reclamo" ;
+  ex:businessDefinition "Solicitudes formales realizadas por clientes para expresar insatisfacción o solicitar una revisión de un servicio o producto." .
+
+ex:Castigo a ex:StandardBusinessConcept ;
+  rdfs:label "castigo" ;
+  ex:businessDefinition "Acción de penalizar o sancionar a un cliente por incumplimiento de obligaciones contractuales." .
+
+ex:Integracion a ex:StandardBusinessConcept ;
+  rdfs:label "integración" ;
+  ex:businessDefinition "Proceso de unificación de datos y operaciones entre diferentes entidades bancarias para mejorar la gestión de cartera y cobranzas." .
+
+ex:Recupero a ex:StandardBusinessConcept ;
+  rdfs:label "recupero" ;
+  ex:businessDefinition "Proceso de recuperación de deudas o saldos pendientes a través de diferentes estrategias y acciones comerciales." .
+
+ex:Proceso a ex:StandardBusinessConcept ;
+  rdfs:label "proceso" ;
+  ex:businessDefinition "El proceso busca crear una última instancia formal antes del juicio." .
+
+ex:Activo a ex:StandardBusinessConcept ;
+  rdfs:label "activo" ;
+  ex:businessDefinition "Realizar activo." .
+
+ex:Expediente a ex:StandardBusinessConcept ;
+  rdfs:label "expediente" ;
+  ex:businessDefinition "Los indicadores principales son acuerdos, expedientes completos y tiempo." .
+
+ex:Acuerdo a ex:StandardBusinessConcept ;
+  rdfs:label "acuerdo" ;
+  ex:businessDefinition "Aceptar acuerdo." .
+
+ex:Evento a ex:StandardBusinessConcept ;
+  rdfs:label "evento" ;
+  ex:businessDefinition "El proceso se activa por eventos de vencimiento, pago, cambio de estado, actualización de score, reclamo, promesa, derivación o revisión periódica." .
+
+ex:Pago a ex:StandardBusinessConcept ;
+  rdfs:label "pago" ;
+  ex:businessDefinition "El proceso busca reflejar pagos rápida y correctamente." .
+
+ex:Cartera a ex:StandardBusinessConcept ;
+  rdfs:label "cartera" ;
+  ex:businessDefinition "La salida debe ser accionable: cartera, prioridad, oferta, contacto, pago, expediente, alerta o métrica certificada." .
+
+ex:Proveedor a ex:StandardBusinessConcept ;
+  rdfs:label "proveedor" ;
+  ex:businessDefinition "Qué proveedor." .
+
+ex:Sla a ex:StandardBusinessConcept ;
+  rdfs:label "SLA" ;
+  ex:businessDefinition "Los indicadores principales son reclamos, SLA y casos tratados." .
+
+ex:Control a ex:StandardBusinessConcept ;
+  rdfs:label "control" ;
+  ex:businessDefinition "Cuando una fuente no concilia se aplica un control de bloqueo o excepción según criticidad." .
+
+ex:Decision a ex:StandardBusinessConcept ;
+  rdfs:label "decisión" ;
+  ex:businessDefinition "Las decisiones de mayor impacto requieren facultades y aprobación." .
+
+ex:Kpi a ex:StandardBusinessConcept ;
+  rdfs:label "KPI" ;
+  ex:businessDefinition "Los indicadores principales son cobertura, certificación, calidad y linaje." .
+
+ex:Pyme a ex:StandardBusinessConcept ;
+  rdfs:label "pyme" ;
+  ex:businessDefinition "Este segmento presenta necesidad de diagnóstico financiero y evaluación de viabilidad." .
+
+ex:Sector a ex:StandardBusinessConcept ;
+  rdfs:label "sector" ;
+  ex:businessDefinition "Este segmento presenta circuitos administrativos y restricciones legales." .
+
+ex:Empresa a ex:StandardBusinessConcept ;
+  rdfs:label "empresa" ;
+  ex:businessDefinition "Este segmento presenta grupo económico, covenants, garantías y alta exposición." .
+
+ex:Agro a ex:StandardBusinessConcept ;
+  rdfs:label "agro" ;
+  ex:businessDefinition "Este segmento presenta ciclos productivos, clima, precios y estacionalidad." .
+
+ex:Industria a ex:StandardBusinessConcept ;
+  rdfs:label "industria" ;
+  ex:businessDefinition "Este segmento presenta flujos ligados a proyectos, certificaciones y grandes contratantes." .
+
+ex:Refinanciada a ex:StandardBusinessConcept ;
+  rdfs:label "refinanciada" ;
+  ex:businessDefinition "Rango o condición: ante nueva mora. Objetivo: evitar refinanciación recurrente. Estrategia: diagnóstico y límites a nuevos planes. Canales: gestor y comité. Intensidad: alta." .
+
+ex:Disputa a ex:StandardBusinessConcept ;
+  rdfs:label "disputa" ;
+  ex:businessDefinition "Rango o condición: mientras se investiga. Objetivo: resolver exigibilidad. Estrategia: pausa, evidencia y respuesta. Canales: atención formal. Intensidad: restringida." .
+
+ex:Garantia a ex:StandardBusinessConcept ;
+  rdfs:label "garantía" ;
+  ex:businessDefinition "Rango o condición: cualquier etapa. Objetivo: optimizar probabilidad y costo. Estrategia: segmentación, acuerdos, agencias y juicio selectivo. Canales: multicanal. Intensidad: proporcional." .
+
+ex:Customer a ex:StandardBusinessConcept ;
+  rdfs:label "customer" ;
+  ex:businessDefinition "Exposición total por cliente, banco, obligación, garantía, pago y restricción." .
+
+ex:Contacto a ex:StandardBusinessConcept ;
+  rdfs:label "contacto" ;
+  ex:businessDefinition "Contactos, consentimientos, horarios, entregabilidad y restricciones." .
+
+ex:Interaccion a ex:StandardBusinessConcept ;
+  rdfs:label "interacción" ;
+  ex:businessDefinition "Canal, mensaje, gestor, agencia, resultado y próxima acción." .
+
+ex:Promesa a ex:StandardBusinessConcept ;
+  rdfs:label "promesa" ;
+  ex:businessDefinition "Señal: compromiso vencido sin pago. Tratamiento recomendado: revisar causa y confiabilidad." .
+
+ex:Solucion a ex:StandardBusinessConcept ;
+  rdfs:label "solución" ;
+  ex:businessDefinition "Planes, cuotas, tasas, quitas, aprobaciones y desempeño." .
+
+ex:Desempeno a ex:StandardBusinessConcept ;
+  rdfs:label "desempeño" ;
+  ex:businessDefinition "KPIs certificados por banco, producto, segmento, etapa, campaña y cohorte." .
+
+ex:Deterioro a ex:StandardBusinessConcept ;
+  rdfs:label "deterioro" ;
+  ex:businessDefinition "Señal: incumplimientos sucesivos y reducción sostenida de ingresos. Tratamiento recomendado: diagnóstico integral y límites a refinanciaciones." .
+
+ex:Caida a ex:StandardBusinessConcept ;
+  rdfs:label "caída" ;
+  ex:businessDefinition "Señal: dificultad acotada e intención de pago. Tratamiento recomendado: validar capacidad y ofrecer solución corta." .
+
+ex:Saldo a ex:StandardBusinessConcept ;
+  rdfs:label "saldo" ;
+  ex:businessDefinition "Señal: costo potencial superior al recupero. Tratamiento recomendado: usar digital o baja intensidad. Antes de actuar, el responsable verifica identidad, saldo, pagos recientes, restricciones, reclamos y exposición total." .
+
+ex:Refinanciacion a ex:StandardBusinessConcept ;
+  rdfs:label "refinanciación" ;
+  ex:businessDefinition "Señal: planes previos fallidos. Tratamiento recomendado: evitar evergreening." .
+
+ex:Modelo a ex:StandardBusinessConcept ;
+  rdfs:label "modelo" ;
+  ex:businessDefinition "Señal: caída de lift o cambio de distribución. Tratamiento recomendado: recalibrar o retirar." .
+
+ex:Migracion a ex:StandardBusinessConcept ;
+  rdfs:label "migración" ;
+  ex:businessDefinition "Señal: cartera pasa a modelo corporativo. Tratamiento recomendado: operar paralelo y reconciliar." .
+
+ex:Rutina a ex:StandardBusinessConcept ;
+  rdfs:label "rutina" ;
+  ex:businessDefinition "El Comité de Performance compara bancos, productos y segmentos. Analiza roll rates, recupero incremental, costo, reclamos, acuerdos y agencias." .
+
+ex:DeudaVencida a ex:BusinessTerm ;
+  rdfs:label "deuda vencida" ;
+  ex:businessDefinition "obligación impaga con vencimiento superado, excluyendo planes vigentes y casos no exigibles." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de deuda. El calificador vencida indica que la obligación ha superado su fecha de pago." ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaImpaga a ex:BusinessTerm ;
+  rdfs:label "deuda impaga" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaMorosa a ex:BusinessTerm ;
+  rdfs:label "deuda morosa" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:Cliente a ex:BusinessTerm ;
+  rdfs:label "cliente" ;
+  ex:businessDefinition "La unidad de decisión es el cliente y su exposición, aunque la registración legal continúe por contrato y banco." ;
+  ex:isStandard "true" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'cliente' se utiliza como el sustantivo canonico en el contexto de la gestión de cobranzas y relaciones comerciales." .
+
+ex:ClienteActivo a ex:BusinessTerm ;
+  rdfs:label "cliente activo" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteEnMora a ex:BusinessTerm ;
+  rdfs:label "cliente en mora" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteResidencial a ex:BusinessTerm ;
+  rdfs:label "cliente residencial" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteViable a ex:BusinessTerm ;
+  rdfs:label "cliente viable" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteViable a ex:BusinessTerm ;
+  rdfs:label "cliente viable" ;
+  ex:businessDefinition "Proteger relaciones valiosas en nómina, pymes, agro, comercios y empresas regionales." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. El calificador viable indica un estado de relación comercial que se desea preservar." ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteActivo a ex:BusinessTerm ;
+  rdfs:label "cliente activo" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteEnBuenEstado a ex:BusinessTerm ;
+  rdfs:label "cliente en buen estado" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:Deuda a ex:BusinessTerm ;
+  rdfs:label "deuda" ;
+  ex:businessDefinition "Reconocer exposición total en los cuatro bancos y evitar comunicaciones o acuerdos contradictorios." ;
+  ex:isStandard "true" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'deuda' se utiliza como el sustantivo canonico en el contexto de la gestión de cobranzas." .
+
+ex:DeudaEnMora a ex:BusinessTerm ;
+  rdfs:label "deuda en mora" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaExigible a ex:BusinessTerm ;
+  rdfs:label "deuda exigible" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:MoraTardia a ex:BusinessTerm ;
+  rdfs:label "mora tardía" ;
+  ex:businessDefinition "Estado de una deuda que ha superado el plazo de pago establecido y se encuentra en un periodo de retraso significativo." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "mora" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de mora. El calificador tardía indica un estado específico de retraso en el pago." ;
+  ex:synonymOf ex:Mora .
+
+ex:MoraAvanzada a ex:BusinessTerm ;
+  rdfs:label "mora avanzada" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "mora" ;
+  ex:synonymOf ex:Mora .
+
+ex:MoraProlongada a ex:BusinessTerm ;
+  rdfs:label "mora prolongada" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "mora" ;
+  ex:synonymOf ex:Mora .
+
+ex:DerivacionJudicial a ex:BusinessTerm ;
+  rdfs:label "derivación judicial" ;
+  ex:businessDefinition "Proceso mediante el cual un caso es trasladado a la autoridad judicial para su resolución, generalmente por incumplimiento de obligaciones." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "derivación" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de derivación. El calificador judicial especifica el contexto legal del proceso." ;
+  ex:synonymOf ex:Derivacion .
+
+ex:ProcesoJudicial a ex:BusinessTerm ;
+  rdfs:label "proceso judicial" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "derivación" ;
+  ex:synonymOf ex:Derivacion .
+
+ex:Agencias a ex:BusinessTerm ;
+  rdfs:label "agencias" ;
+  ex:businessDefinition "Entidades que actúan en representación de la compañía para gestionar cobranzas, negociaciones o servicios relacionados." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "agencia" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Término que se refiere a entidades que colaboran en procesos de cobranza." ;
+  ex:synonymOf ex:Agencia .
+
+ex:AgenciasDeCobranza a ex:BusinessTerm ;
+  rdfs:label "agencias de cobranza" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "agencia" ;
+  ex:synonymOf ex:Agencia .
+
+ex:Reclamos a ex:BusinessTerm ;
+  rdfs:label "reclamos" ;
+  ex:businessDefinition "Solicitudes formales realizadas por clientes para expresar insatisfacción o solicitar una revisión de un servicio o producto." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "reclamo" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Término que se refiere a la acción de los clientes al expresar insatisfacción." ;
+  ex:synonymOf ex:Reclamo .
+
+ex:Quejas a ex:BusinessTerm ;
+  rdfs:label "quejas" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "reclamo" ;
+  ex:synonymOf ex:Reclamo .
+
+ex:Reclamaciones a ex:BusinessTerm ;
+  rdfs:label "reclamaciones" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "reclamo" ;
+  ex:synonymOf ex:Reclamo .
+
+ex:Castigo a ex:BusinessTerm ;
+  rdfs:label "castigo" ;
+  ex:businessDefinition "Acción de penalizar o sancionar a un cliente por incumplimiento de obligaciones contractuales." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "castigo" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Término que se refiere a la acción de penalizar a un cliente por incumplimiento." .
+
+ex:Penalizacion a ex:BusinessTerm ;
+  rdfs:label "penalización" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "castigo" ;
+  ex:synonymOf ex:Castigo .
+
+ex:Sancion a ex:BusinessTerm ;
+  rdfs:label "sanción" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "castigo" ;
+  ex:synonymOf ex:Castigo .
+
+ex:IntegracionBancos a ex:BusinessTerm ;
+  rdfs:label "integración bancos" ;
+  ex:businessDefinition "Proceso de unificación de datos y operaciones entre diferentes entidades bancarias para mejorar la gestión de cartera y cobranzas." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "integración" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Término que se refiere a la acción de integrar operaciones entre bancos." ;
+  ex:synonymOf ex:Integracion .
+
+ex:UnificacionBancaria a ex:BusinessTerm ;
+  rdfs:label "unificación bancaria" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "integración" ;
+  ex:synonymOf ex:Integracion .
+
+ex:Recupero a ex:BusinessTerm ;
+  rdfs:label "recupero" ;
+  ex:businessDefinition "Proceso de recuperación de deudas o saldos pendientes a través de diferentes estrategias y acciones comerciales." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "recupero" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Término que se refiere al proceso de recuperar deudas." .
+
+ex:Cobranza a ex:BusinessTerm ;
+  rdfs:label "cobranza" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "recupero" ;
+  ex:synonymOf ex:Recupero .
+
+ex:RecuperacionDeDeudas a ex:BusinessTerm ;
+  rdfs:label "recuperación de deudas" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "recupero" ;
+  ex:synonymOf ex:Recupero .
+
+ex:DeudaExigible a ex:BusinessTerm ;
+  rdfs:label "deuda exigible" ;
+  ex:businessDefinition "Aquel monto que se puede reclamar a un deudor en virtud de una obligación contractual." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'deuda exigible' se refiere a un tipo específico de deuda que puede ser reclamada." ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaReclamable a ex:BusinessTerm ;
+  rdfs:label "deuda reclamable" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:ClienteResidencial a ex:BusinessTerm ;
+  rdfs:label "cliente residencial" ;
+  ex:businessDefinition "Aquel que pertenece al segmento de clientes orientado al uso domestico o del hogar." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. El calificador residencial es un atributo de segmento." ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteHogar a ex:BusinessTerm ;
+  rdfs:label "cliente hogar" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteActivo a ex:BusinessTerm ;
+  rdfs:label "cliente activo" ;
+  ex:businessDefinition "Aquel que mantiene una relacion comercial vigente y habilitada con la compania." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. El calificador activo indica estado operativo." ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteHabilitado a ex:BusinessTerm ;
+  rdfs:label "cliente habilitado" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteVigente a ex:BusinessTerm ;
+  rdfs:label "cliente vigente" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:MoraIntermedia a ex:BusinessTerm ;
+  rdfs:label "mora intermedia" ;
+  ex:businessDefinition "El proceso busca acordar soluciones sostenibles entre treinta y uno y sesenta días." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "mora" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de mora. El calificador intermedia indica un rango específico de tiempo." ;
+  ex:synonymOf ex:Mora .
+
+ex:MoraMedia a ex:BusinessTerm ;
+  rdfs:label "mora media" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "mora" ;
+  ex:synonymOf ex:Mora .
+
+ex:PreJudicial a ex:BusinessTerm ;
+  rdfs:label "pre-judicial" ;
+  ex:businessDefinition "El proceso busca crear una última instancia formal antes del juicio." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "proceso" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'pre-judicial' describe un proceso específico, que es un atributo del concepto general de proceso." ;
+  ex:synonymOf ex:Proceso .
+
+ex:InstanciaPreJudicial a ex:BusinessTerm ;
+  rdfs:label "instancia pre-judicial" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "proceso" ;
+  ex:synonymOf ex:Proceso .
+
+ex:Activo a ex:BusinessTerm ;
+  rdfs:label "activo" ;
+  ex:businessDefinition "Realizar activo." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "activo" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'activo' se menciona en el contexto de decisiones, pero no se define como un sustantivo puro." .
+
+ex:Expediente a ex:BusinessTerm ;
+  rdfs:label "expediente" ;
+  ex:businessDefinition "Los indicadores principales son acuerdos, expedientes completos y tiempo." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "expediente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'expediente' se menciona como parte de los indicadores, pero no se define como un sustantivo puro." .
+
+ex:Acuerdo a ex:BusinessTerm ;
+  rdfs:label "acuerdo" ;
+  ex:businessDefinition "Aceptar acuerdo." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "acuerdo" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'acuerdo' se menciona en el contexto de decisiones, pero no se define como un sustantivo puro." .
+
+ex:EventoVencimiento a ex:BusinessTerm ;
+  rdfs:label "evento de vencimiento" ;
+  ex:businessDefinition "El proceso se activa por eventos de vencimiento, pago, cambio de estado, actualización de score, reclamo, promesa, derivación o revisión periódica." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'evento' se utiliza en un contexto más amplio, y 'vencimiento' es un atributo que califica el tipo de evento." ;
+  ex:synonymOf ex:Evento .
+
+ex:EventoDeActualizacionDeScore a ex:BusinessTerm ;
+  rdfs:label "evento de actualización de score" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:synonymOf ex:Evento .
+
+ex:EventoDeCambioDeEstado a ex:BusinessTerm ;
+  rdfs:label "evento de cambio de estado" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:synonymOf ex:Evento .
+
+ex:EventoDeDerivacion a ex:BusinessTerm ;
+  rdfs:label "evento de derivación" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:synonymOf ex:Evento .
+
+ex:EventoDePago a ex:BusinessTerm ;
+  rdfs:label "evento de pago" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:synonymOf ex:Evento .
+
+ex:EventoDePromesa a ex:BusinessTerm ;
+  rdfs:label "evento de promesa" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:synonymOf ex:Evento .
+
+ex:EventoDeReclamo a ex:BusinessTerm ;
+  rdfs:label "evento de reclamo" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:synonymOf ex:Evento .
+
+ex:EventoDeRevisionPeriodica a ex:BusinessTerm ;
+  rdfs:label "evento de revisión periódica" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:synonymOf ex:Evento .
+
+ex:Pago a ex:BusinessTerm ;
+  rdfs:label "pago" ;
+  ex:businessDefinition "El proceso busca reflejar pagos rápida y correctamente." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "pago" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'pago' se menciona como parte del proceso de imputación, representando un concepto clave en la gestión de transacciones." .
+
+ex:PagoReciente a ex:BusinessTerm ;
+  rdfs:label "pago reciente" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "pago" ;
+  ex:synonymOf ex:Pago .
+
+ex:ClienteSensibles a ex:BusinessTerm ;
+  rdfs:label "clientes sensibles" ;
+  ex:businessDefinition "El proceso busca proteger clientes sensibles y resolver quejas." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. El calificador sensibles indica un estado de riesgo o vulnerabilidad." ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClientesVulnerables a ex:BusinessTerm ;
+  rdfs:label "clientes vulnerables" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:Cartera a ex:BusinessTerm ;
+  rdfs:label "cartera" ;
+  ex:businessDefinition "La salida debe ser accionable: cartera, prioridad, oferta, contacto, pago, expediente, alerta o métrica certificada." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cartera" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'cartera' se menciona como parte de la salida accionable, representando un concepto específico en el contexto del documento." .
+
+ex:Reclamo a ex:BusinessTerm ;
+  rdfs:label "reclamo" ;
+  ex:businessDefinition "Los indicadores principales son reclamos, SLA y casos tratados." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "reclamo" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'reclamo' se define como uno de los indicadores principales a analizar, representando un concepto específico en el contexto del documento." .
+
+ex:Proveedor a ex:BusinessTerm ;
+  rdfs:label "proveedor" ;
+  ex:businessDefinition "Qué proveedor." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "proveedor" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'proveedor' se menciona en el contexto de decisiones a tomar, representando un concepto específico en el documento." .
+
+ex:SLA a ex:BusinessTerm ;
+  rdfs:label "SLA" ;
+  ex:businessDefinition "Los indicadores principales son reclamos, SLA y casos tratados." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "SLA" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'SLA' se menciona como uno de los indicadores principales a analizar, representando un concepto específico en el contexto del documento." .
+
+ex:Control a ex:BusinessTerm ;
+  rdfs:label "control" ;
+  ex:businessDefinition "Cuando una fuente no concilia se aplica un control de bloqueo o excepción según criticidad." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "control" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'control' se refiere a un mecanismo aplicado en caso de discrepancias en las fuentes." .
+
+ex:ControlDeBloqueo a ex:BusinessTerm ;
+  rdfs:label "control de bloqueo" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "control" ;
+  ex:synonymOf ex:Control .
+
+ex:ControlDeExcepcion a ex:BusinessTerm ;
+  rdfs:label "control de excepción" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "control" ;
+  ex:synonymOf ex:Control .
+
+ex:Decisión a ex:BusinessTerm ;
+  rdfs:label "decisión" ;
+  ex:businessDefinition "Las decisiones de mayor impacto requieren facultades y aprobación." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "decisión" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'decisión' se define en el contexto de la necesidad de aprobación para decisiones significativas." .
+
+ex:DecisionesDeImpacto a ex:BusinessTerm ;
+  rdfs:label "decisiones de impacto" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "decisión" ;
+  ex:synonymOf ex:Decision .
+
+ex:KPI a ex:BusinessTerm ;
+  rdfs:label "KPI" ;
+  ex:businessDefinition "Los indicadores principales son cobertura, certificación, calidad y linaje." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "KPI" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término 'KPI' se menciona como parte de los indicadores que deben analizarse en el proceso." .
+
+ex:IndicadorClaveDeDesempeno a ex:BusinessTerm ;
+  rdfs:label "indicador clave de desempeño" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "KPI" ;
+  ex:synonymOf ex:Kpi .
+
+ex:IndicadorClaveDeRendimiento a ex:BusinessTerm ;
+  rdfs:label "indicador clave de rendimiento" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "KPI" ;
+  ex:synonymOf ex:Kpi .
+
+ex:IndicadoresPrincipales a ex:BusinessTerm ;
+  rdfs:label "indicadores principales" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "KPI" ;
+  ex:synonymOf ex:Kpi .
+
+ex:ClientesDeNomina a ex:BusinessTerm ;
+  rdfs:label "clientes de nómina" ;
+  ex:businessDefinition "Este segmento presenta ingresos observables y sensibilidad por el uso de acreditaciones." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. El calificador de nómina indica un segmento específico basado en ingresos observables." ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClientesNomina a ex:BusinessTerm ;
+  rdfs:label "clientes nómina" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ComerciosYMicroempresas a ex:BusinessTerm ;
+  rdfs:label "comercios y microempresas" ;
+  ex:businessDefinition "Este segmento presenta flujo variable y mezcla de obligaciones personales y comerciales." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. Este término describe un segmento específico de clientes comerciales." ;
+  ex:synonymOf ex:Cliente .
+
+ex:Comercios a ex:BusinessTerm ;
+  rdfs:label "comercios" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:Microempresas a ex:BusinessTerm ;
+  rdfs:label "microempresas" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:IndividuosMasivos a ex:BusinessTerm ;
+  rdfs:label "individuos masivos" ;
+  ex:businessDefinition "Este segmento presenta alta cantidad, saldos heterogéneos y necesidad de automatización." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. Este término describe un segmento específico de clientes individuales." ;
+  ex:synonymOf ex:Cliente .
+
+ex:IndividuosMasivos a ex:BusinessTerm ;
+  rdfs:label "individuos masivos" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:BancaPreferencial a ex:BusinessTerm ;
+  rdfs:label "banca preferencial" ;
+  ex:businessDefinition "Este segmento presenta relaciones múltiples, mayor exposición y riesgo reputacional." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. Este término describe un segmento específico de clientes con relaciones múltiples." ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClientesPreferenciales a ex:BusinessTerm ;
+  rdfs:label "clientes preferenciales" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClientesVulnerables a ex:BusinessTerm ;
+  rdfs:label "clientes vulnerables" ;
+  ex:businessDefinition "Este segmento presenta circunstancias que exigen adaptación y supervisión. El tratamiento utiliza canal humano preferente. La estrategia incluye pausa, menor frecuencia, lenguaje claro y programas especiales." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. El calificador vulnerable indica un estado que requiere atención especial." ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClientesConNecesidadesEspeciales a ex:BusinessTerm ;
+  rdfs:label "clientes con necesidades especiales" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClientesEnRiesgo a ex:BusinessTerm ;
+  rdfs:label "clientes en riesgo" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClientesEnSituacionVulnerable a ex:BusinessTerm ;
+  rdfs:label "clientes en situación vulnerable" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:Pymes a ex:BusinessTerm ;
+  rdfs:label "pymes" ;
+  ex:businessDefinition "Este segmento presenta necesidad de diagnóstico financiero y evaluación de viabilidad." ;
+  ex:isStandard "true" ;
+  ex:standardLabel "pyme" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término pymes se refiere a un tipo de entidad económica que es un estándar en el contexto de negocios." ;
+  ex:synonymOf ex:Pyme .
+
+ex:PequenasYMedianasEmpresas a ex:BusinessTerm ;
+  rdfs:label "pequeñas y medianas empresas" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "pyme" ;
+  ex:synonymOf ex:Pyme .
+
+ex:SectorPublico a ex:BusinessTerm ;
+  rdfs:label "sector público" ;
+  ex:businessDefinition "Este segmento presenta circuitos administrativos y restricciones legales." ;
+  ex:isStandard "true" ;
+  ex:standardLabel "sector" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "El término sector público se refiere a una categoría de entidades que operan bajo regulaciones gubernamentales." ;
+  ex:synonymOf ex:Sector .
+
+ex:AdministracionPublica a ex:BusinessTerm ;
+  rdfs:label "administración pública" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "sector" ;
+  ex:synonymOf ex:Sector .
+
+ex:EntidadesGubernamentales a ex:BusinessTerm ;
+  rdfs:label "entidades gubernamentales" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "sector" ;
+  ex:synonymOf ex:Sector .
+
+ex:EmpresasMedianasYCoporativas a ex:BusinessTerm ;
+  rdfs:label "empresas medianas y corporativas" ;
+  ex:businessDefinition "Este segmento presenta grupo económico, covenants, garantías y alta exposición." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "empresa" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de empresa. El calificador mediana y corporativa indica el tamaño y tipo de la entidad." ;
+  ex:synonymOf ex:Empresa .
+
+ex:Corporaciones a ex:BusinessTerm ;
+  rdfs:label "corporaciones" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "empresa" ;
+  ex:synonymOf ex:Empresa .
+
+ex:EmpresasMedianas a ex:BusinessTerm ;
+  rdfs:label "empresas medianas" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "empresa" ;
+  ex:synonymOf ex:Empresa .
+
+ex:AgroYEconomiasRegionales a ex:BusinessTerm ;
+  rdfs:label "agro y economías regionales" ;
+  ex:businessDefinition "Este segmento presenta ciclos productivos, clima, precios y estacionalidad." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "agro" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de agro. El término se refiere a un sector específico de la economía." ;
+  ex:synonymOf ex:Agro .
+
+ex:EconomiasLocales a ex:BusinessTerm ;
+  rdfs:label "economías locales" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "agro" ;
+  ex:synonymOf ex:Agro .
+
+ex:SectoresAgricolas a ex:BusinessTerm ;
+  rdfs:label "sectores agrícolas" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "agro" ;
+  ex:synonymOf ex:Agro .
+
+ex:MineriaEnergiaYPetroleo a ex:BusinessTerm ;
+  rdfs:label "minería, energía y petróleo" ;
+  ex:businessDefinition "Este segmento presenta flujos ligados a proyectos, certificaciones y grandes contratantes." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "industria" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de industria. El término se refiere a un conjunto de sectores económicos relacionados." ;
+  ex:synonymOf ex:Industria .
+
+ex:SectorEnergetico a ex:BusinessTerm ;
+  rdfs:label "sector energético" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "industria" ;
+  ex:synonymOf ex:Industria .
+
+ex:SectorMinero a ex:BusinessTerm ;
+  rdfs:label "sector minero" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "industria" ;
+  ex:synonymOf ex:Industria .
+
+ex:DeudaPreMora a ex:BusinessTerm ;
+  rdfs:label "deuda pre-mora" ;
+  ex:businessDefinition "Rango o condición: hasta el vencimiento. Objetivo: evitar el incumplimiento. Estrategia: recordatorios, débito voluntario, aviso de fondos insuficientes y autoservicio." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de deuda. El calificador pre-mora indica un estado antes del incumplimiento." ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaEnPreMora a ex:BusinessTerm ;
+  rdfs:label "deuda en pre-mora" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaTemprana a ex:BusinessTerm ;
+  rdfs:label "deuda temprana" ;
+  ex:businessDefinition "Rango o condición: 8 a 30 días. Objetivo: normalizar antes de consolidación. Estrategia: secuencia omnicanal, llamada selectiva y primera alternativa." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de deuda. El calificador temprana indica un estado inicial en el proceso de cobranza." ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaEnEtapaTemprana a ex:BusinessTerm ;
+  rdfs:label "deuda en etapa temprana" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaIntermedia a ex:BusinessTerm ;
+  rdfs:label "deuda intermedia" ;
+  ex:businessDefinition "Rango o condición: 31 a 60 días. Objetivo: diagnosticar y acordar. Estrategia: entrevista, affordability y consolidación." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de deuda. El calificador intermedia indica un estado en el proceso de cobranza que requiere diagnóstico." ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaEnEtapaIntermedia a ex:BusinessTerm ;
+  rdfs:label "deuda en etapa intermedia" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaAvanzada a ex:BusinessTerm ;
+  rdfs:label "deuda avanzada" ;
+  ex:businessDefinition "Rango o condición: 61 a 90 días. Objetivo: impedir default. Estrategia: gestión intensiva, propuestas formales y garantías." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de deuda. El calificador avanzada indica un estado crítico en el proceso de cobranza." ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaEnEtapaAvanzada a ex:BusinessTerm ;
+  rdfs:label "deuda en etapa avanzada" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaTardia a ex:BusinessTerm ;
+  rdfs:label "deuda tardía" ;
+  ex:businessDefinition "Rango o condición: 91 a 180 días. Objetivo: maximizar recupero neto. Estrategia: especialistas, agencias, quitas y pre-judicial." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de deuda. El calificador tardía indica un estado avanzado en el proceso de cobranza." ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaEnEtapaTardia a ex:BusinessTerm ;
+  rdfs:label "deuda en etapa tardía" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaPreJudicial a ex:BusinessTerm ;
+  rdfs:label "deuda pre-judicial" ;
+  ex:businessDefinition "Rango o condición: 181 a 360 días. Objetivo: resolver o preparar acción. Estrategia: validación documental, intimación y oferta final." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de deuda. El calificador pre-judicial indica un estado antes de acciones legales." ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaEnEtapaPreJudicial a ex:BusinessTerm ;
+  rdfs:label "deuda en etapa pre-judicial" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaJudicial a ex:BusinessTerm ;
+  rdfs:label "deuda judicial" ;
+  ex:businessDefinition "Rango o condición: según expediente. Objetivo: recuperar legalmente. Estrategia: demanda, embargo, garantía, mediación y acuerdo." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de deuda. El calificador judicial indica un estado en el proceso legal de cobranza." ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaEnEtapaJudicial a ex:BusinessTerm ;
+  rdfs:label "deuda en etapa judicial" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:RefinanciadaVigente a ex:BusinessTerm ;
+  rdfs:label "refinanciada vigente" ;
+  ex:businessDefinition "Rango o condición: durante el plan. Objetivo: sostener el acuerdo. Estrategia: recordatorios y alertas. Canales: app, correo, WhatsApp y gestor. Intensidad: preventiva." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "refinanciada" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de refinanciada. El calificador vigente indica estado operativo." ;
+  ex:synonymOf ex:Refinanciada .
+
+ex:RefinanciacionActiva a ex:BusinessTerm ;
+  rdfs:label "refinanciación activa" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "refinanciada" ;
+  ex:synonymOf ex:Refinanciada .
+
+ex:RefinanciadaIncumplida a ex:BusinessTerm ;
+  rdfs:label "refinanciada incumplida" ;
+  ex:businessDefinition "Rango o condición: ante nueva mora. Objetivo: evitar refinanciación recurrente. Estrategia: diagnóstico y límites a nuevos planes. Canales: gestor y comité. Intensidad: alta." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "refinanciada" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de refinanciada. El calificador incumplida indica estado operativo." ;
+  ex:synonymOf ex:Refinanciada .
+
+ex:RefinanciacionFallida a ex:BusinessTerm ;
+  rdfs:label "refinanciación fallida" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "refinanciada" ;
+  ex:synonymOf ex:Refinanciada .
+
+ex:EnDisputa a ex:BusinessTerm ;
+  rdfs:label "en disputa" ;
+  ex:businessDefinition "Rango o condición: mientras se investiga. Objetivo: resolver exigibilidad. Estrategia: pausa, evidencia y respuesta. Canales: atención formal. Intensidad: restringida." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "disputa" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de disputa. El calificador en indica estado operativo." ;
+  ex:synonymOf ex:Disputa .
+
+ex:EnControversia a ex:BusinessTerm ;
+  rdfs:label "en controversia" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "disputa" ;
+  ex:synonymOf ex:Disputa .
+
+ex:Garantizada a ex:BusinessTerm ;
+  rdfs:label "garantizada" ;
+  ex:businessDefinition "Rango o condición: cualquier etapa. Objetivo: comparar flujo y activo. Estrategia: negociación, valuación y eventual ejecución. Canales: gestor y legal. Intensidad: según valor." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "garantía" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de garantía. El calificador garantizada indica estado operativo." ;
+  ex:synonymOf ex:Garantia .
+
+ex:ConGarantia a ex:BusinessTerm ;
+  rdfs:label "con garantía" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "garantía" ;
+  ex:synonymOf ex:Garantia .
+
+ex:SinGarantia a ex:BusinessTerm ;
+  rdfs:label "sin garantía" ;
+  ex:businessDefinition "Rango o condición: cualquier etapa. Objetivo: optimizar probabilidad y costo. Estrategia: segmentación, acuerdos, agencias y juicio selectivo. Canales: multicanal. Intensidad: proporcional." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "garantía" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de garantía. El calificador sin indica estado operativo." ;
+  ex:synonymOf ex:Garantia .
+
+ex:SinRespaldo a ex:BusinessTerm ;
+  rdfs:label "sin respaldo" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "garantía" ;
+  ex:synonymOf ex:Garantia .
+
+ex:CustomerDebt360 a ex:BusinessTerm ;
+  rdfs:label "Customer Debt 360" ;
+  ex:businessDefinition "Exposición total por cliente, banco, obligación, garantía, pago y restricción." ;
+  ex:isStandard "true" ;
+  ex:standardLabel "customer" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Es una entidad compuesta que representa la exposición total de un cliente en relación a su deuda." ;
+  ex:synonymOf ex:Customer .
+
+ex:DelinquencyEvents a ex:BusinessTerm ;
+  rdfs:label "Delinquency Events" ;
+  ex:businessDefinition "Historia de vencimientos, buckets, normalizaciones, pagos y refinanciaciones." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de evento. Se refiere a eventos relacionados con la morosidad." ;
+  ex:synonymOf ex:Evento .
+
+ex:EventosDeMorosidad a ex:BusinessTerm ;
+  rdfs:label "eventos de morosidad" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:synonymOf ex:Evento .
+
+ex:ContactabilityAndPreferences a ex:BusinessTerm ;
+  rdfs:label "Contactability and Preferences" ;
+  ex:businessDefinition "Contactos, consentimientos, horarios, entregabilidad y restricciones." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "contacto" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de contacto. Se refiere a la capacidad de contactar y las preferencias del cliente." ;
+  ex:synonymOf ex:Contacto .
+
+ex:ContactabilidadYPreferencias a ex:BusinessTerm ;
+  rdfs:label "contactabilidad y preferencias" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "contacto" ;
+  ex:synonymOf ex:Contacto .
+
+ex:CollectionsInteractions a ex:BusinessTerm ;
+  rdfs:label "Collections Interactions" ;
+  ex:businessDefinition "Canal, mensaje, gestor, agencia, resultado y próxima acción." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "interacción" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de interacción. Se refiere a las interacciones en el proceso de cobranzas." ;
+  ex:synonymOf ex:Interaccion .
+
+ex:InteraccionesDeCobranzas a ex:BusinessTerm ;
+  rdfs:label "interacciones de cobranzas" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "interacción" ;
+  ex:synonymOf ex:Interaccion .
+
+ex:PaymentPromises a ex:BusinessTerm ;
+  rdfs:label "Payment Promises" ;
+  ex:businessDefinition "Monto, fecha, estado y cumplimiento." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "promesa" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de promesa. Se refiere a las promesas de pago realizadas por los clientes." ;
+  ex:synonymOf ex:Promesa .
+
+ex:PromesasDePago a ex:BusinessTerm ;
+  rdfs:label "promesas de pago" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "promesa" ;
+  ex:synonymOf ex:Promesa .
+
+ex:PaymentSolutions a ex:BusinessTerm ;
+  rdfs:label "Payment Solutions" ;
+  ex:businessDefinition "Planes, cuotas, tasas, quitas, aprobaciones y desempeño." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "solución" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de solución. Se refiere a las soluciones ofrecidas para el pago de deudas." ;
+  ex:synonymOf ex:Solucion .
+
+ex:SolucionesDePago a ex:BusinessTerm ;
+  rdfs:label "soluciones de pago" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "solución" ;
+  ex:synonymOf ex:Solucion .
+
+ex:LegalRecovery a ex:BusinessTerm ;
+  rdfs:label "Legal Recovery" ;
+  ex:businessDefinition "Expedientes, hitos, estudio, costo, recupero y garantías." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "recupero" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de recupero. Se refiere al proceso de recuperación legal de deudas." ;
+  ex:synonymOf ex:Recupero .
+
+ex:RecuperoLegal a ex:BusinessTerm ;
+  rdfs:label "recupero legal" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "recupero" ;
+  ex:synonymOf ex:Recupero .
+
+ex:CollectionsPerformance a ex:BusinessTerm ;
+  rdfs:label "Collections Performance" ;
+  ex:businessDefinition "KPIs certificados por banco, producto, segmento, etapa, campaña y cohorte." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "desempeño" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de desempeño. Se refiere al rendimiento en el proceso de cobranzas." ;
+  ex:synonymOf ex:Desempeno .
+
+ex:DesempenoDeCobranzas a ex:BusinessTerm ;
+  rdfs:label "desempeño de cobranzas" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "desempeño" ;
+  ex:synonymOf ex:Desempeno .
+
+ex:ClienteVulnerable a ex:BusinessTerm ;
+  rdfs:label "cliente vulnerable" ;
+  ex:businessDefinition "Señal: situación sensible. Tratamiento recomendado: adaptar frecuencia, canal y propuesta." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. El calificador vulnerable indica una necesidad especial de atención." ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteEnRiesgo a ex:BusinessTerm ;
+  rdfs:label "cliente en riesgo" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteEnSituacionSensible a ex:BusinessTerm ;
+  rdfs:label "cliente en situación sensible" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:DeterioroEstructural a ex:BusinessTerm ;
+  rdfs:label "deterioro estructural" ;
+  ex:businessDefinition "Señal: incumplimientos sucesivos y reducción sostenida de ingresos. Tratamiento recomendado: diagnóstico integral y límites a refinanciaciones." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deterioro" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de deterioro. El calificador estructural indica un tipo específico de deterioro relacionado con ingresos." ;
+  ex:synonymOf ex:Deterioro .
+
+ex:DeterioroFinanciero a ex:BusinessTerm ;
+  rdfs:label "deterioro financiero" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deterioro" ;
+  ex:synonymOf ex:Deterioro .
+
+ex:CaidaTemporalDeIngresos a ex:BusinessTerm ;
+  rdfs:label "caída temporal de ingresos" ;
+  ex:businessDefinition "Señal: dificultad acotada e intención de pago. Tratamiento recomendado: validar capacidad y ofrecer solución corta." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "caída" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de caída. El calificador temporal indica un estado específico de caída en ingresos." ;
+  ex:synonymOf ex:Caida .
+
+ex:CaidaDeIngresos a ex:BusinessTerm ;
+  rdfs:label "caída de ingresos" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "caída" ;
+  ex:synonymOf ex:Caida .
+
+ex:PymeEstacional a ex:BusinessTerm ;
+  rdfs:label "pyme estacional" ;
+  ex:businessDefinition "Señal: flujo concentrado en fechas productivas. Tratamiento recomendado: alinear vencimientos con el ciclo." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "pyme" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de pyme. El calificador estacional indica un tipo específico de pyme que presenta variaciones en su flujo de ingresos." ;
+  ex:synonymOf ex:Pyme .
+
+ex:PymeConEstacionalidad a ex:BusinessTerm ;
+  rdfs:label "pyme con estacionalidad" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "pyme" ;
+  ex:synonymOf ex:Pyme .
+
+ex:ClienteMultibanco a ex:BusinessTerm ;
+  rdfs:label "cliente multibanco" ;
+  ex:businessDefinition "Señal: deuda en más de una entidad. Tratamiento recomendado: coordinar tratamiento consolidado." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. El calificador multibanco indica la relación con múltiples entidades." ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteDeudorMultibanco a ex:BusinessTerm ;
+  rdfs:label "cliente deudor multibanco" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:SaldoDisputado a ex:BusinessTerm ;
+  rdfs:label "saldo disputado" ;
+  ex:businessDefinition "Señal: cuestionamiento de exigibilidad. Tratamiento recomendado: pausar la parte disputada e investigar." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "saldo" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de saldo. El calificador disputado indica un estado de cuestionamiento." ;
+  ex:synonymOf ex:Saldo .
+
+ex:SaldoEnDisputa a ex:BusinessTerm ;
+  rdfs:label "saldo en disputa" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "saldo" ;
+  ex:synonymOf ex:Saldo .
+
+ex:ClienteEstrategico a ex:BusinessTerm ;
+  rdfs:label "cliente estratégico" ;
+  ex:businessDefinition "Señal: relación amplia y exposición alta. Tratamiento recomendado: coordinar con Comercial sin ocultar mora. Antes de actuar, el responsable verifica identidad, saldo, pagos recientes, restricciones, reclamos y exposición total." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de cliente. El calificador estratégico indica un nivel de relación y exposición." ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClienteClave a ex:BusinessTerm ;
+  rdfs:label "cliente clave" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:ClientePrioritario a ex:BusinessTerm ;
+  rdfs:label "cliente prioritario" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "cliente" ;
+  ex:synonymOf ex:Cliente .
+
+ex:DeudaGarantizada a ex:BusinessTerm ;
+  rdfs:label "deuda garantizada" ;
+  ex:businessDefinition "Señal: activo o flujo de respaldo. Tratamiento recomendado: comparar acuerdo y ejecución. Antes de actuar, el responsable verifica identidad, saldo, pagos recientes, restricciones, reclamos y exposición total." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de deuda. El calificador garantizada indica un respaldo asociado." ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaAsegurada a ex:BusinessTerm ;
+  rdfs:label "deuda asegurada" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:DeudaRespaldada a ex:BusinessTerm ;
+  rdfs:label "deuda respaldada" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "deuda" ;
+  ex:synonymOf ex:Deuda .
+
+ex:BajoSaldo a ex:BusinessTerm ;
+  rdfs:label "bajo saldo" ;
+  ex:businessDefinition "Señal: costo potencial superior al recupero. Tratamiento recomendado: usar digital o baja intensidad. Antes de actuar, el responsable verifica identidad, saldo, pagos recientes, restricciones, reclamos y exposición total." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "saldo" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de saldo. El calificador bajo indica un estado de cantidad." ;
+  ex:synonymOf ex:Saldo .
+
+ex:SaldoBajo a ex:BusinessTerm ;
+  rdfs:label "saldo bajo" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "saldo" ;
+  ex:synonymOf ex:Saldo .
+
+ex:SaldoReducido a ex:BusinessTerm ;
+  rdfs:label "saldo reducido" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "saldo" ;
+  ex:synonymOf ex:Saldo .
+
+ex:PromesaIncumplida a ex:BusinessTerm ;
+  rdfs:label "promesa incumplida" ;
+  ex:businessDefinition "Señal: compromiso vencido sin pago. Tratamiento recomendado: revisar causa y confiabilidad." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "promesa" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de promesa. El calificador incumplida indica estado de la promesa." ;
+  ex:synonymOf ex:Promesa .
+
+ex:CompromisoVencido a ex:BusinessTerm ;
+  rdfs:label "compromiso vencido" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "promesa" ;
+  ex:synonymOf ex:Promesa .
+
+ex:EventoClimatico a ex:BusinessTerm ;
+  rdfs:label "evento climático" ;
+  ex:businessDefinition "Señal: impacto regional en producción. Tratamiento recomendado: activar protocolo sectorial." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de evento. El calificador climático especifica el tipo de evento." ;
+  ex:synonymOf ex:Evento .
+
+ex:ImpactoClimatico a ex:BusinessTerm ;
+  rdfs:label "impacto climático" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "evento" ;
+  ex:synonymOf ex:Evento .
+
+ex:MultiplesRefinanciaciones a ex:BusinessTerm ;
+  rdfs:label "múltiples refinanciaciones" ;
+  ex:businessDefinition "Señal: planes previos fallidos. Tratamiento recomendado: evitar evergreening." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "refinanciación" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de refinanciación. El calificador múltiples indica la cantidad de refinanciaciones previas." ;
+  ex:synonymOf ex:Refinanciacion .
+
+ex:RefinanciacionesFallidas a ex:BusinessTerm ;
+  rdfs:label "refinanciaciones fallidas" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "refinanciación" ;
+  ex:synonymOf ex:Refinanciacion .
+
+ex:ContactoInvalido a ex:BusinessTerm ;
+  rdfs:label "contacto inválido" ;
+  ex:businessDefinition "Señal: teléfono o correo no pertenece al cliente." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "contacto" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de contacto. El calificador inválido indica que la información no es correcta." ;
+  ex:synonymOf ex:Contacto .
+
+ex:ContactoNoValido a ex:BusinessTerm ;
+  rdfs:label "contacto no válido" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "contacto" ;
+  ex:synonymOf ex:Contacto .
+
+ex:ReclamoPorFrecuencia a ex:BusinessTerm ;
+  rdfs:label "reclamo por frecuencia" ;
+  ex:businessDefinition "Señal: cliente reporta exceso de mensajes." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "reclamo" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de reclamo. El calificador por frecuencia indica el motivo del reclamo." ;
+  ex:synonymOf ex:Reclamo .
+
+ex:ReclamoPorExcesoDeMensajes a ex:BusinessTerm ;
+  rdfs:label "reclamo por exceso de mensajes" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "reclamo" ;
+  ex:synonymOf ex:Reclamo .
+
+ex:AgenciaBajoDesempeno a ex:BusinessTerm ;
+  rdfs:label "agencia con bajo desempeño" ;
+  ex:businessDefinition "Señal: recupero bajo y quejas altas. Tratamiento recomendado: retirar o reasignar cartera." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "agencia" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de agencia. El calificador bajo desempeño indica un estado de rendimiento." ;
+  ex:synonymOf ex:Agencia .
+
+ex:AgenciaDeBajoRendimiento a ex:BusinessTerm ;
+  rdfs:label "agencia de bajo rendimiento" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "agencia" ;
+  ex:synonymOf ex:Agencia .
+
+ex:ModeloDrift a ex:BusinessTerm ;
+  rdfs:label "modelo con drift" ;
+  ex:businessDefinition "Señal: caída de lift o cambio de distribución. Tratamiento recomendado: recalibrar o retirar." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "modelo" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de modelo. El calificador drift indica un cambio en el comportamiento del modelo." ;
+  ex:synonymOf ex:Modelo .
+
+ex:ModeloConCambioDeDistribucion a ex:BusinessTerm ;
+  rdfs:label "modelo con cambio de distribución" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "modelo" ;
+  ex:synonymOf ex:Modelo .
+
+ex:MigracionBanco a ex:BusinessTerm ;
+  rdfs:label "migración de banco" ;
+  ex:businessDefinition "Señal: cartera pasa a modelo corporativo. Tratamiento recomendado: operar paralelo y reconciliar." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "migración" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de migración. El calificador de banco indica el contexto específico de la migración." ;
+  ex:synonymOf ex:Migracion .
+
+ex:MigracionDeCartera a ex:BusinessTerm ;
+  rdfs:label "migración de cartera" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "migración" ;
+  ex:synonymOf ex:Migracion .
+
+ex:RutinaDiaria a ex:BusinessTerm ;
+  rdfs:label "rutina diaria" ;
+  ex:businessDefinition "Los equipos validan conciliación, pagos, incidentes y disponibilidad de campañas." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "rutina" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de rutina. El calificador diaria indica la frecuencia de la rutina." ;
+  ex:synonymOf ex:Rutina .
+
+ex:RutinaOperativaDiaria a ex:BusinessTerm ;
+  rdfs:label "rutina operativa diaria" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "rutina" ;
+  ex:synonymOf ex:Rutina .
+
+ex:RutinaSemanal a ex:BusinessTerm ;
+  rdfs:label "rutina semanal" ;
+  ex:businessDefinition "El Comité de Performance compara bancos, productos y segmentos. Analiza roll rates, recupero incremental, costo, reclamos, acuerdos y agencias." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "rutina" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de rutina. El calificador semanal indica la frecuencia de la rutina." ;
+  ex:synonymOf ex:Rutina .
+
+ex:RutinaOperativaSemanal a ex:BusinessTerm ;
+  rdfs:label "rutina operativa semanal" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "rutina" ;
+  ex:synonymOf ex:Rutina .
+
+ex:RutinaMensual a ex:BusinessTerm ;
+  rdfs:label "rutina mensual" ;
+  ex:businessDefinition "El Comité Ejecutivo revisa provisiones, pérdida, beneficio, presupuesto, modelos, riesgos y avance de integración." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "rutina" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de rutina. El calificador mensual indica la frecuencia de la rutina." ;
+  ex:synonymOf ex:Rutina .
+
+ex:RutinaOperativaMensual a ex:BusinessTerm ;
+  rdfs:label "rutina operativa mensual" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "rutina" ;
+  ex:synonymOf ex:Rutina .
+
+ex:RutinaTrimestral a ex:BusinessTerm ;
+  rdfs:label "rutina trimestral" ;
+  ex:businessDefinition "Se revisan políticas, facultades, contratos, segmentaciones, semántica y roadmap." ;
+  ex:isStandard "false" ;
+  ex:standardLabel "rutina" ;
+  ex:reviewStatus "approved" ;
+  ex:inferenceRationale "Variante calificada de rutina. El calificador trimestral indica la frecuencia de la rutina." ;
+  ex:synonymOf ex:Rutina .
+
+ex:RutinaOperativaTrimestral a ex:BusinessTerm ;
+  rdfs:label "rutina operativa trimestral" ;
+  ex:isStandard "false" ;
+  ex:standardLabel "rutina" ;
+  ex:synonymOf ex:Rutina .
+
+
+
+# Approved technical mappings
+

@@ -1,0 +1,127 @@
+@prefix ex: <http://example.com/semantic-layer#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BusinessConcept a rdfs:Class ;
+    rdfs:label "Business Concept" .
+
+ex:Table a rdfs:Class ;
+    rdfs:label "Physical Table" .
+
+ex:Column a rdfs:Class ;
+    rdfs:label "Physical Column" .
+
+ex:hasSynonym a rdf:Property ;
+    rdfs:domain ex:BusinessConcept ;
+    rdfs:range rdfs:Literal .
+
+ex:businessDefinition a rdf:Property ;
+    rdfs:domain ex:BusinessConcept ;
+    rdfs:range rdfs:Literal .
+
+ex:sqlRule a rdf:Property ;
+    rdfs:domain ex:BusinessConcept ;
+    rdfs:range rdfs:Literal .
+
+ex:mapsToTable a rdf:Property ;
+    rdfs:domain ex:BusinessConcept ;
+    rdfs:range ex:Table .
+
+ex:mapsToColumn a rdf:Property ;
+    rdfs:domain ex:BusinessConcept ;
+    rdfs:range ex:Column .
+
+ex:belongsToTable a rdf:Property ;
+    rdfs:domain ex:Column ;
+    rdfs:range ex:Table .
+
+ex:tableComment a rdf:Property ;
+  rdfs:domain ex:Table ;
+  rdfs:range rdfs:Literal .
+
+ex:columnComment a rdf:Property ;
+  rdfs:domain ex:Column ;
+  rdfs:range rdfs:Literal .
+
+ex:dataQualityNote a rdf:Property ;
+  rdfs:domain ex:Column ;
+  rdfs:range rdfs:Literal .
+
+ex:semanticHint a rdf:Property ;
+  rdfs:domain ex:Column ;
+  rdfs:range rdfs:Literal .
+
+ex:rowCount a rdf:Property ;
+  rdfs:domain ex:Table ;
+  rdfs:range rdfs:Literal .
+
+ex:nullCount a rdf:Property ;
+  rdfs:domain ex:Column ;
+  rdfs:range rdfs:Literal .
+
+ex:distinctCount a rdf:Property ;
+  rdfs:domain ex:Column ;
+  rdfs:range rdfs:Literal .
+
+ex:sampleValues a rdf:Property ;
+  rdfs:domain ex:Column ;
+  rdfs:range rdfs:Literal .
+
+  #################################################################
+# Business graph puro
+#################################################################
+
+ex:BusinessTerm a rdfs:Class ;
+  rdfs:label "Business Term" .
+
+ex:StandardBusinessConcept a rdfs:Class ;
+  rdfs:label "Standard Business Concept" .
+
+ex:synonymOf a rdf:Property ;
+  rdfs:domain ex:BusinessTerm ;
+  rdfs:range ex:StandardBusinessConcept .
+
+ex:isStandard a rdf:Property ;
+  rdfs:domain ex:BusinessTerm ;
+  rdfs:range rdfs:Literal .
+
+ex:standardStatus a rdf:Property ;
+  rdfs:domain ex:BusinessTerm ;
+  rdfs:range rdfs:Literal .
+
+ex:standardLabel a rdf:Property ;
+  rdfs:domain ex:BusinessTerm ;
+  rdfs:range rdfs:Literal .
+
+ex:reviewStatus a rdf:Property ;
+  rdfs:range rdfs:Literal .
+
+ex:inferenceRationale a rdf:Property ;
+  rdfs:range rdfs:Literal .
+
+
+#################################################################
+# Semantic mappings publicados
+#################################################################
+
+ex:TechnicalMapping a rdfs:Class ;
+  rdfs:label "Technical Mapping" .
+
+ex:mapsConcept a rdf:Property ;
+  rdfs:domain ex:TechnicalMapping ;
+  rdfs:range ex:StandardBusinessConcept .
+
+ex:mappingStatus a rdf:Property ;
+  rdfs:domain ex:TechnicalMapping ;
+  rdfs:range rdfs:Literal .
+
+ex:confidence a rdf:Property ;
+  rdfs:domain ex:TechnicalMapping ;
+  rdfs:range rdfs:Literal .
+
+ex:mapsToValue a rdf:Property ;
+  rdfs:domain ex:TechnicalMapping ;
+  rdfs:range rdfs:Literal .
+
+ex:sqlRule a rdf:Property ;
+  rdfs:range rdfs:Literal .

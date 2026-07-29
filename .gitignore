@@ -1,0 +1,65 @@
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+.eggs/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+logs/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+
+# Distribution / packaging
+*.whl
+*.tar.gz
+
+# MyPy / type checkers
+.mypy_cache/
+.dmypy.json
+.pytype/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/

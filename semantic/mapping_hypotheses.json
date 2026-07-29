@@ -1,0 +1,30 @@
+[
+  {
+    "mapping_id": "DeudaVencidaMapping",
+    "concept_label": "deuda",
+    "table": "invoices",
+    "columns": [
+      "status",
+      "due_date",
+      "payment_plan_flag"
+    ],
+    "value": "",
+    "sql_rule": "status = 'UNPAID' AND due_date < CURRENT_DATE AND payment_plan_flag = false",
+    "confidence": "high",
+    "rationale": "La definicion indica: impagas (status=UNPAID), fecha superada (due_date < CURRENT_DATE), sin plan de pago (payment_plan_flag=false).",
+    "mapping_status": "candidate"
+  },
+  {
+    "mapping_id": "ClienteActivoMapping",
+    "concept_label": "cliente",
+    "table": "customers",
+    "columns": [
+      "status"
+    ],
+    "value": "",
+    "sql_rule": "status = 'ACTIVE'",
+    "confidence": "high",
+    "rationale": "La definicion indica que el cliente debe tener una relacion comercial vigente, lo que se traduce a un estado activo (status=ACTIVE).",
+    "mapping_status": "candidate"
+  }
+]

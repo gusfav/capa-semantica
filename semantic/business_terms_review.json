@@ -1,0 +1,1137 @@
+[
+  {
+    "term_id": "DeudaVencida",
+    "term_label": "deuda vencida",
+    "definition": "obligación impaga con vencimiento superado, excluyendo planes vigentes y casos no exigibles.",
+    "is_standard": false,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda impaga",
+      "deuda morosa"
+    ],
+    "rationale": "Variante calificada de deuda. El calificador vencida indica que la obligación ha superado su fecha de pago.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Cliente",
+    "term_label": "cliente",
+    "definition": "La unidad de decisión es el cliente y su exposición, aunque la registración legal continúe por contrato y banco.",
+    "is_standard": true,
+    "standard_label": "cliente",
+    "synonyms": [
+      "cliente activo",
+      "cliente en mora",
+      "cliente residencial",
+      "cliente viable"
+    ],
+    "rationale": "El término 'cliente' se utiliza como el sustantivo canonico en el contexto de la gestión de cobranzas y relaciones comerciales.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ClienteViable",
+    "term_label": "cliente viable",
+    "definition": "Proteger relaciones valiosas en nómina, pymes, agro, comercios y empresas regionales.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "cliente activo",
+      "cliente en buen estado"
+    ],
+    "rationale": "Variante calificada de cliente. El calificador viable indica un estado de relación comercial que se desea preservar.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Deuda",
+    "term_label": "deuda",
+    "definition": "Reconocer exposición total en los cuatro bancos y evitar comunicaciones o acuerdos contradictorios.",
+    "is_standard": true,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda en mora",
+      "deuda exigible"
+    ],
+    "rationale": "El término 'deuda' se utiliza como el sustantivo canonico en el contexto de la gestión de cobranzas.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "MoraTardia",
+    "term_label": "mora tardía",
+    "definition": "Estado de una deuda que ha superado el plazo de pago establecido y se encuentra en un periodo de retraso significativo.",
+    "is_standard": false,
+    "standard_label": "mora",
+    "synonyms": [
+      "mora avanzada",
+      "mora prolongada"
+    ],
+    "rationale": "Variante calificada de mora. El calificador tardía indica un estado específico de retraso en el pago.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DerivacionJudicial",
+    "term_label": "derivación judicial",
+    "definition": "Proceso mediante el cual un caso es trasladado a la autoridad judicial para su resolución, generalmente por incumplimiento de obligaciones.",
+    "is_standard": false,
+    "standard_label": "derivación",
+    "synonyms": [
+      "proceso judicial"
+    ],
+    "rationale": "Variante calificada de derivación. El calificador judicial especifica el contexto legal del proceso.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Agencias",
+    "term_label": "agencias",
+    "definition": "Entidades que actúan en representación de la compañía para gestionar cobranzas, negociaciones o servicios relacionados.",
+    "is_standard": false,
+    "standard_label": "agencia",
+    "synonyms": [
+      "agencias de cobranza"
+    ],
+    "rationale": "Término que se refiere a entidades que colaboran en procesos de cobranza.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Reclamos",
+    "term_label": "reclamos",
+    "definition": "Solicitudes formales realizadas por clientes para expresar insatisfacción o solicitar una revisión de un servicio o producto.",
+    "is_standard": false,
+    "standard_label": "reclamo",
+    "synonyms": [
+      "quejas",
+      "reclamaciones"
+    ],
+    "rationale": "Término que se refiere a la acción de los clientes al expresar insatisfacción.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Castigo",
+    "term_label": "castigo",
+    "definition": "Acción de penalizar o sancionar a un cliente por incumplimiento de obligaciones contractuales.",
+    "is_standard": false,
+    "standard_label": "castigo",
+    "synonyms": [
+      "penalización",
+      "sanción"
+    ],
+    "rationale": "Término que se refiere a la acción de penalizar a un cliente por incumplimiento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "IntegracionBancos",
+    "term_label": "integración bancos",
+    "definition": "Proceso de unificación de datos y operaciones entre diferentes entidades bancarias para mejorar la gestión de cartera y cobranzas.",
+    "is_standard": false,
+    "standard_label": "integración",
+    "synonyms": [
+      "unificación bancaria"
+    ],
+    "rationale": "Término que se refiere a la acción de integrar operaciones entre bancos.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Recupero",
+    "term_label": "recupero",
+    "definition": "Proceso de recuperación de deudas o saldos pendientes a través de diferentes estrategias y acciones comerciales.",
+    "is_standard": false,
+    "standard_label": "recupero",
+    "synonyms": [
+      "cobranza",
+      "recuperación de deudas"
+    ],
+    "rationale": "Término que se refiere al proceso de recuperar deudas.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DeudaExigible",
+    "term_label": "deuda exigible",
+    "definition": "Aquel monto que se puede reclamar a un deudor en virtud de una obligación contractual.",
+    "is_standard": false,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda reclamable"
+    ],
+    "rationale": "El término 'deuda exigible' se refiere a un tipo específico de deuda que puede ser reclamada.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ClienteResidencial",
+    "term_label": "cliente residencial",
+    "definition": "Aquel que pertenece al segmento de clientes orientado al uso domestico o del hogar.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "cliente hogar"
+    ],
+    "rationale": "Variante calificada de cliente. El calificador residencial es un atributo de segmento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ClienteActivo",
+    "term_label": "cliente activo",
+    "definition": "Aquel que mantiene una relacion comercial vigente y habilitada con la compania.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "cliente habilitado",
+      "cliente vigente"
+    ],
+    "rationale": "Variante calificada de cliente. El calificador activo indica estado operativo.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "MoraIntermedia",
+    "term_label": "mora intermedia",
+    "definition": "El proceso busca acordar soluciones sostenibles entre treinta y uno y sesenta días.",
+    "is_standard": false,
+    "standard_label": "mora",
+    "synonyms": [
+      "mora media"
+    ],
+    "rationale": "Variante calificada de mora. El calificador intermedia indica un rango específico de tiempo.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "PreJudicial",
+    "term_label": "pre-judicial",
+    "definition": "El proceso busca crear una última instancia formal antes del juicio.",
+    "is_standard": false,
+    "standard_label": "proceso",
+    "synonyms": [
+      "instancia pre-judicial"
+    ],
+    "rationale": "El término 'pre-judicial' describe un proceso específico, que es un atributo del concepto general de proceso.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Activo",
+    "term_label": "activo",
+    "definition": "Realizar activo.",
+    "is_standard": false,
+    "standard_label": "activo",
+    "synonyms": [],
+    "rationale": "El término 'activo' se menciona en el contexto de decisiones, pero no se define como un sustantivo puro.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Expediente",
+    "term_label": "expediente",
+    "definition": "Los indicadores principales son acuerdos, expedientes completos y tiempo.",
+    "is_standard": false,
+    "standard_label": "expediente",
+    "synonyms": [],
+    "rationale": "El término 'expediente' se menciona como parte de los indicadores, pero no se define como un sustantivo puro.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Acuerdo",
+    "term_label": "acuerdo",
+    "definition": "Aceptar acuerdo.",
+    "is_standard": false,
+    "standard_label": "acuerdo",
+    "synonyms": [],
+    "rationale": "El término 'acuerdo' se menciona en el contexto de decisiones, pero no se define como un sustantivo puro.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "EventoVencimiento",
+    "term_label": "evento de vencimiento",
+    "definition": "El proceso se activa por eventos de vencimiento, pago, cambio de estado, actualización de score, reclamo, promesa, derivación o revisión periódica.",
+    "is_standard": false,
+    "standard_label": "evento",
+    "synonyms": [
+      "evento de actualización de score",
+      "evento de cambio de estado",
+      "evento de derivación",
+      "evento de pago",
+      "evento de promesa",
+      "evento de reclamo",
+      "evento de revisión periódica"
+    ],
+    "rationale": "El término 'evento' se utiliza en un contexto más amplio, y 'vencimiento' es un atributo que califica el tipo de evento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Pago",
+    "term_label": "pago",
+    "definition": "El proceso busca reflejar pagos rápida y correctamente.",
+    "is_standard": false,
+    "standard_label": "pago",
+    "synonyms": [
+      "pago reciente"
+    ],
+    "rationale": "El término 'pago' se menciona como parte del proceso de imputación, representando un concepto clave en la gestión de transacciones.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ClienteSensibles",
+    "term_label": "clientes sensibles",
+    "definition": "El proceso busca proteger clientes sensibles y resolver quejas.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "clientes vulnerables"
+    ],
+    "rationale": "Variante calificada de cliente. El calificador sensibles indica un estado de riesgo o vulnerabilidad.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Cartera",
+    "term_label": "cartera",
+    "definition": "La salida debe ser accionable: cartera, prioridad, oferta, contacto, pago, expediente, alerta o métrica certificada.",
+    "is_standard": false,
+    "standard_label": "cartera",
+    "synonyms": [],
+    "rationale": "El término 'cartera' se menciona como parte de la salida accionable, representando un concepto específico en el contexto del documento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Reclamo",
+    "term_label": "reclamo",
+    "definition": "Los indicadores principales son reclamos, SLA y casos tratados.",
+    "is_standard": false,
+    "standard_label": "reclamo",
+    "synonyms": [],
+    "rationale": "El término 'reclamo' se define como uno de los indicadores principales a analizar, representando un concepto específico en el contexto del documento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Proveedor",
+    "term_label": "proveedor",
+    "definition": "Qué proveedor.",
+    "is_standard": false,
+    "standard_label": "proveedor",
+    "synonyms": [],
+    "rationale": "El término 'proveedor' se menciona en el contexto de decisiones a tomar, representando un concepto específico en el documento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "SLA",
+    "term_label": "SLA",
+    "definition": "Los indicadores principales son reclamos, SLA y casos tratados.",
+    "is_standard": false,
+    "standard_label": "SLA",
+    "synonyms": [],
+    "rationale": "El término 'SLA' se menciona como uno de los indicadores principales a analizar, representando un concepto específico en el contexto del documento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Control",
+    "term_label": "control",
+    "definition": "Cuando una fuente no concilia se aplica un control de bloqueo o excepción según criticidad.",
+    "is_standard": false,
+    "standard_label": "control",
+    "synonyms": [
+      "control de bloqueo",
+      "control de excepción"
+    ],
+    "rationale": "El término 'control' se refiere a un mecanismo aplicado en caso de discrepancias en las fuentes.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Decisión",
+    "term_label": "decisión",
+    "definition": "Las decisiones de mayor impacto requieren facultades y aprobación.",
+    "is_standard": false,
+    "standard_label": "decisión",
+    "synonyms": [
+      "decisiones de impacto"
+    ],
+    "rationale": "El término 'decisión' se define en el contexto de la necesidad de aprobación para decisiones significativas.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "KPI",
+    "term_label": "KPI",
+    "definition": "Los indicadores principales son cobertura, certificación, calidad y linaje.",
+    "is_standard": false,
+    "standard_label": "KPI",
+    "synonyms": [
+      "indicador clave de desempeño",
+      "indicador clave de rendimiento",
+      "indicadores principales"
+    ],
+    "rationale": "El término 'KPI' se menciona como parte de los indicadores que deben analizarse en el proceso.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ClientesDeNomina",
+    "term_label": "clientes de nómina",
+    "definition": "Este segmento presenta ingresos observables y sensibilidad por el uso de acreditaciones.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "clientes nómina"
+    ],
+    "rationale": "Variante calificada de cliente. El calificador de nómina indica un segmento específico basado en ingresos observables.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ComerciosYMicroempresas",
+    "term_label": "comercios y microempresas",
+    "definition": "Este segmento presenta flujo variable y mezcla de obligaciones personales y comerciales.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "comercios",
+      "microempresas"
+    ],
+    "rationale": "Variante calificada de cliente. Este término describe un segmento específico de clientes comerciales.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "IndividuosMasivos",
+    "term_label": "individuos masivos",
+    "definition": "Este segmento presenta alta cantidad, saldos heterogéneos y necesidad de automatización.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "individuos masivos"
+    ],
+    "rationale": "Variante calificada de cliente. Este término describe un segmento específico de clientes individuales.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "BancaPreferencial",
+    "term_label": "banca preferencial",
+    "definition": "Este segmento presenta relaciones múltiples, mayor exposición y riesgo reputacional.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "clientes preferenciales"
+    ],
+    "rationale": "Variante calificada de cliente. Este término describe un segmento específico de clientes con relaciones múltiples.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ClientesVulnerables",
+    "term_label": "clientes vulnerables",
+    "definition": "Este segmento presenta circunstancias que exigen adaptación y supervisión. El tratamiento utiliza canal humano preferente. La estrategia incluye pausa, menor frecuencia, lenguaje claro y programas especiales.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "clientes con necesidades especiales",
+      "clientes en riesgo",
+      "clientes en situación vulnerable"
+    ],
+    "rationale": "Variante calificada de cliente. El calificador vulnerable indica un estado que requiere atención especial.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Pymes",
+    "term_label": "pymes",
+    "definition": "Este segmento presenta necesidad de diagnóstico financiero y evaluación de viabilidad.",
+    "is_standard": true,
+    "standard_label": "pyme",
+    "synonyms": [
+      "pequeñas y medianas empresas"
+    ],
+    "rationale": "El término pymes se refiere a un tipo de entidad económica que es un estándar en el contexto de negocios.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "SectorPublico",
+    "term_label": "sector público",
+    "definition": "Este segmento presenta circuitos administrativos y restricciones legales.",
+    "is_standard": true,
+    "standard_label": "sector",
+    "synonyms": [
+      "administración pública",
+      "entidades gubernamentales"
+    ],
+    "rationale": "El término sector público se refiere a una categoría de entidades que operan bajo regulaciones gubernamentales.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "EmpresasMedianasYCoporativas",
+    "term_label": "empresas medianas y corporativas",
+    "definition": "Este segmento presenta grupo económico, covenants, garantías y alta exposición.",
+    "is_standard": false,
+    "standard_label": "empresa",
+    "synonyms": [
+      "corporaciones",
+      "empresas medianas"
+    ],
+    "rationale": "Variante calificada de empresa. El calificador mediana y corporativa indica el tamaño y tipo de la entidad.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "AgroYEconomiasRegionales",
+    "term_label": "agro y economías regionales",
+    "definition": "Este segmento presenta ciclos productivos, clima, precios y estacionalidad.",
+    "is_standard": false,
+    "standard_label": "agro",
+    "synonyms": [
+      "economías locales",
+      "sectores agrícolas"
+    ],
+    "rationale": "Variante calificada de agro. El término se refiere a un sector específico de la economía.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "MineriaEnergiaYPetroleo",
+    "term_label": "minería, energía y petróleo",
+    "definition": "Este segmento presenta flujos ligados a proyectos, certificaciones y grandes contratantes.",
+    "is_standard": false,
+    "standard_label": "industria",
+    "synonyms": [
+      "sector energético",
+      "sector minero"
+    ],
+    "rationale": "Variante calificada de industria. El término se refiere a un conjunto de sectores económicos relacionados.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DeudaPreMora",
+    "term_label": "deuda pre-mora",
+    "definition": "Rango o condición: hasta el vencimiento. Objetivo: evitar el incumplimiento. Estrategia: recordatorios, débito voluntario, aviso de fondos insuficientes y autoservicio.",
+    "is_standard": false,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda en pre-mora"
+    ],
+    "rationale": "Variante calificada de deuda. El calificador pre-mora indica un estado antes del incumplimiento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DeudaTemprana",
+    "term_label": "deuda temprana",
+    "definition": "Rango o condición: 8 a 30 días. Objetivo: normalizar antes de consolidación. Estrategia: secuencia omnicanal, llamada selectiva y primera alternativa.",
+    "is_standard": false,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda en etapa temprana"
+    ],
+    "rationale": "Variante calificada de deuda. El calificador temprana indica un estado inicial en el proceso de cobranza.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DeudaIntermedia",
+    "term_label": "deuda intermedia",
+    "definition": "Rango o condición: 31 a 60 días. Objetivo: diagnosticar y acordar. Estrategia: entrevista, affordability y consolidación.",
+    "is_standard": false,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda en etapa intermedia"
+    ],
+    "rationale": "Variante calificada de deuda. El calificador intermedia indica un estado en el proceso de cobranza que requiere diagnóstico.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DeudaAvanzada",
+    "term_label": "deuda avanzada",
+    "definition": "Rango o condición: 61 a 90 días. Objetivo: impedir default. Estrategia: gestión intensiva, propuestas formales y garantías.",
+    "is_standard": false,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda en etapa avanzada"
+    ],
+    "rationale": "Variante calificada de deuda. El calificador avanzada indica un estado crítico en el proceso de cobranza.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DeudaTardia",
+    "term_label": "deuda tardía",
+    "definition": "Rango o condición: 91 a 180 días. Objetivo: maximizar recupero neto. Estrategia: especialistas, agencias, quitas y pre-judicial.",
+    "is_standard": false,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda en etapa tardía"
+    ],
+    "rationale": "Variante calificada de deuda. El calificador tardía indica un estado avanzado en el proceso de cobranza.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DeudaPreJudicial",
+    "term_label": "deuda pre-judicial",
+    "definition": "Rango o condición: 181 a 360 días. Objetivo: resolver o preparar acción. Estrategia: validación documental, intimación y oferta final.",
+    "is_standard": false,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda en etapa pre-judicial"
+    ],
+    "rationale": "Variante calificada de deuda. El calificador pre-judicial indica un estado antes de acciones legales.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DeudaJudicial",
+    "term_label": "deuda judicial",
+    "definition": "Rango o condición: según expediente. Objetivo: recuperar legalmente. Estrategia: demanda, embargo, garantía, mediación y acuerdo.",
+    "is_standard": false,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda en etapa judicial"
+    ],
+    "rationale": "Variante calificada de deuda. El calificador judicial indica un estado en el proceso legal de cobranza.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "RefinanciadaVigente",
+    "term_label": "refinanciada vigente",
+    "definition": "Rango o condición: durante el plan. Objetivo: sostener el acuerdo. Estrategia: recordatorios y alertas. Canales: app, correo, WhatsApp y gestor. Intensidad: preventiva.",
+    "is_standard": false,
+    "standard_label": "refinanciada",
+    "synonyms": [
+      "refinanciación activa"
+    ],
+    "rationale": "Variante calificada de refinanciada. El calificador vigente indica estado operativo.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "RefinanciadaIncumplida",
+    "term_label": "refinanciada incumplida",
+    "definition": "Rango o condición: ante nueva mora. Objetivo: evitar refinanciación recurrente. Estrategia: diagnóstico y límites a nuevos planes. Canales: gestor y comité. Intensidad: alta.",
+    "is_standard": false,
+    "standard_label": "refinanciada",
+    "synonyms": [
+      "refinanciación fallida"
+    ],
+    "rationale": "Variante calificada de refinanciada. El calificador incumplida indica estado operativo.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "EnDisputa",
+    "term_label": "en disputa",
+    "definition": "Rango o condición: mientras se investiga. Objetivo: resolver exigibilidad. Estrategia: pausa, evidencia y respuesta. Canales: atención formal. Intensidad: restringida.",
+    "is_standard": false,
+    "standard_label": "disputa",
+    "synonyms": [
+      "en controversia"
+    ],
+    "rationale": "Variante calificada de disputa. El calificador en indica estado operativo.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "Garantizada",
+    "term_label": "garantizada",
+    "definition": "Rango o condición: cualquier etapa. Objetivo: comparar flujo y activo. Estrategia: negociación, valuación y eventual ejecución. Canales: gestor y legal. Intensidad: según valor.",
+    "is_standard": false,
+    "standard_label": "garantía",
+    "synonyms": [
+      "con garantía"
+    ],
+    "rationale": "Variante calificada de garantía. El calificador garantizada indica estado operativo.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "SinGarantia",
+    "term_label": "sin garantía",
+    "definition": "Rango o condición: cualquier etapa. Objetivo: optimizar probabilidad y costo. Estrategia: segmentación, acuerdos, agencias y juicio selectivo. Canales: multicanal. Intensidad: proporcional.",
+    "is_standard": false,
+    "standard_label": "garantía",
+    "synonyms": [
+      "sin respaldo"
+    ],
+    "rationale": "Variante calificada de garantía. El calificador sin indica estado operativo.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "CustomerDebt360",
+    "term_label": "Customer Debt 360",
+    "definition": "Exposición total por cliente, banco, obligación, garantía, pago y restricción.",
+    "is_standard": true,
+    "standard_label": "customer",
+    "synonyms": [],
+    "rationale": "Es una entidad compuesta que representa la exposición total de un cliente en relación a su deuda.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DelinquencyEvents",
+    "term_label": "Delinquency Events",
+    "definition": "Historia de vencimientos, buckets, normalizaciones, pagos y refinanciaciones.",
+    "is_standard": false,
+    "standard_label": "evento",
+    "synonyms": [
+      "eventos de morosidad"
+    ],
+    "rationale": "Variante calificada de evento. Se refiere a eventos relacionados con la morosidad.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ContactabilityAndPreferences",
+    "term_label": "Contactability and Preferences",
+    "definition": "Contactos, consentimientos, horarios, entregabilidad y restricciones.",
+    "is_standard": false,
+    "standard_label": "contacto",
+    "synonyms": [
+      "contactabilidad y preferencias"
+    ],
+    "rationale": "Variante calificada de contacto. Se refiere a la capacidad de contactar y las preferencias del cliente.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "CollectionsInteractions",
+    "term_label": "Collections Interactions",
+    "definition": "Canal, mensaje, gestor, agencia, resultado y próxima acción.",
+    "is_standard": false,
+    "standard_label": "interacción",
+    "synonyms": [
+      "interacciones de cobranzas"
+    ],
+    "rationale": "Variante calificada de interacción. Se refiere a las interacciones en el proceso de cobranzas.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "PaymentPromises",
+    "term_label": "Payment Promises",
+    "definition": "Monto, fecha, estado y cumplimiento.",
+    "is_standard": false,
+    "standard_label": "promesa",
+    "synonyms": [
+      "promesas de pago"
+    ],
+    "rationale": "Variante calificada de promesa. Se refiere a las promesas de pago realizadas por los clientes.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "PaymentSolutions",
+    "term_label": "Payment Solutions",
+    "definition": "Planes, cuotas, tasas, quitas, aprobaciones y desempeño.",
+    "is_standard": false,
+    "standard_label": "solución",
+    "synonyms": [
+      "soluciones de pago"
+    ],
+    "rationale": "Variante calificada de solución. Se refiere a las soluciones ofrecidas para el pago de deudas.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "LegalRecovery",
+    "term_label": "Legal Recovery",
+    "definition": "Expedientes, hitos, estudio, costo, recupero y garantías.",
+    "is_standard": false,
+    "standard_label": "recupero",
+    "synonyms": [
+      "recupero legal"
+    ],
+    "rationale": "Variante calificada de recupero. Se refiere al proceso de recuperación legal de deudas.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "CollectionsPerformance",
+    "term_label": "Collections Performance",
+    "definition": "KPIs certificados por banco, producto, segmento, etapa, campaña y cohorte.",
+    "is_standard": false,
+    "standard_label": "desempeño",
+    "synonyms": [
+      "desempeño de cobranzas"
+    ],
+    "rationale": "Variante calificada de desempeño. Se refiere al rendimiento en el proceso de cobranzas.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ClienteVulnerable",
+    "term_label": "cliente vulnerable",
+    "definition": "Señal: situación sensible. Tratamiento recomendado: adaptar frecuencia, canal y propuesta.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "cliente en riesgo",
+      "cliente en situación sensible"
+    ],
+    "rationale": "Variante calificada de cliente. El calificador vulnerable indica una necesidad especial de atención.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DeterioroEstructural",
+    "term_label": "deterioro estructural",
+    "definition": "Señal: incumplimientos sucesivos y reducción sostenida de ingresos. Tratamiento recomendado: diagnóstico integral y límites a refinanciaciones.",
+    "is_standard": false,
+    "standard_label": "deterioro",
+    "synonyms": [
+      "deterioro financiero"
+    ],
+    "rationale": "Variante calificada de deterioro. El calificador estructural indica un tipo específico de deterioro relacionado con ingresos.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "CaidaTemporalDeIngresos",
+    "term_label": "caída temporal de ingresos",
+    "definition": "Señal: dificultad acotada e intención de pago. Tratamiento recomendado: validar capacidad y ofrecer solución corta.",
+    "is_standard": false,
+    "standard_label": "caída",
+    "synonyms": [
+      "caída de ingresos"
+    ],
+    "rationale": "Variante calificada de caída. El calificador temporal indica un estado específico de caída en ingresos.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "PymeEstacional",
+    "term_label": "pyme estacional",
+    "definition": "Señal: flujo concentrado en fechas productivas. Tratamiento recomendado: alinear vencimientos con el ciclo.",
+    "is_standard": false,
+    "standard_label": "pyme",
+    "synonyms": [
+      "pyme con estacionalidad"
+    ],
+    "rationale": "Variante calificada de pyme. El calificador estacional indica un tipo específico de pyme que presenta variaciones en su flujo de ingresos.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ClienteMultibanco",
+    "term_label": "cliente multibanco",
+    "definition": "Señal: deuda en más de una entidad. Tratamiento recomendado: coordinar tratamiento consolidado.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "cliente deudor multibanco"
+    ],
+    "rationale": "Variante calificada de cliente. El calificador multibanco indica la relación con múltiples entidades.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "SaldoDisputado",
+    "term_label": "saldo disputado",
+    "definition": "Señal: cuestionamiento de exigibilidad. Tratamiento recomendado: pausar la parte disputada e investigar.",
+    "is_standard": false,
+    "standard_label": "saldo",
+    "synonyms": [
+      "saldo en disputa"
+    ],
+    "rationale": "Variante calificada de saldo. El calificador disputado indica un estado de cuestionamiento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ClienteEstrategico",
+    "term_label": "cliente estratégico",
+    "definition": "Señal: relación amplia y exposición alta. Tratamiento recomendado: coordinar con Comercial sin ocultar mora. Antes de actuar, el responsable verifica identidad, saldo, pagos recientes, restricciones, reclamos y exposición total.",
+    "is_standard": false,
+    "standard_label": "cliente",
+    "synonyms": [
+      "cliente clave",
+      "cliente prioritario"
+    ],
+    "rationale": "Variante calificada de cliente. El calificador estratégico indica un nivel de relación y exposición.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "DeudaGarantizada",
+    "term_label": "deuda garantizada",
+    "definition": "Señal: activo o flujo de respaldo. Tratamiento recomendado: comparar acuerdo y ejecución. Antes de actuar, el responsable verifica identidad, saldo, pagos recientes, restricciones, reclamos y exposición total.",
+    "is_standard": false,
+    "standard_label": "deuda",
+    "synonyms": [
+      "deuda asegurada",
+      "deuda respaldada"
+    ],
+    "rationale": "Variante calificada de deuda. El calificador garantizada indica un respaldo asociado.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "BajoSaldo",
+    "term_label": "bajo saldo",
+    "definition": "Señal: costo potencial superior al recupero. Tratamiento recomendado: usar digital o baja intensidad. Antes de actuar, el responsable verifica identidad, saldo, pagos recientes, restricciones, reclamos y exposición total.",
+    "is_standard": false,
+    "standard_label": "saldo",
+    "synonyms": [
+      "saldo bajo",
+      "saldo reducido"
+    ],
+    "rationale": "Variante calificada de saldo. El calificador bajo indica un estado de cantidad.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "PromesaIncumplida",
+    "term_label": "promesa incumplida",
+    "definition": "Señal: compromiso vencido sin pago. Tratamiento recomendado: revisar causa y confiabilidad.",
+    "is_standard": false,
+    "standard_label": "promesa",
+    "synonyms": [
+      "compromiso vencido"
+    ],
+    "rationale": "Variante calificada de promesa. El calificador incumplida indica estado de la promesa.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "EventoClimatico",
+    "term_label": "evento climático",
+    "definition": "Señal: impacto regional en producción. Tratamiento recomendado: activar protocolo sectorial.",
+    "is_standard": false,
+    "standard_label": "evento",
+    "synonyms": [
+      "impacto climático"
+    ],
+    "rationale": "Variante calificada de evento. El calificador climático especifica el tipo de evento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "MultiplesRefinanciaciones",
+    "term_label": "múltiples refinanciaciones",
+    "definition": "Señal: planes previos fallidos. Tratamiento recomendado: evitar evergreening.",
+    "is_standard": false,
+    "standard_label": "refinanciación",
+    "synonyms": [
+      "refinanciaciones fallidas"
+    ],
+    "rationale": "Variante calificada de refinanciación. El calificador múltiples indica la cantidad de refinanciaciones previas.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ContactoInvalido",
+    "term_label": "contacto inválido",
+    "definition": "Señal: teléfono o correo no pertenece al cliente.",
+    "is_standard": false,
+    "standard_label": "contacto",
+    "synonyms": [
+      "contacto no válido"
+    ],
+    "rationale": "Variante calificada de contacto. El calificador inválido indica que la información no es correcta.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ReclamoPorFrecuencia",
+    "term_label": "reclamo por frecuencia",
+    "definition": "Señal: cliente reporta exceso de mensajes.",
+    "is_standard": false,
+    "standard_label": "reclamo",
+    "synonyms": [
+      "reclamo por exceso de mensajes"
+    ],
+    "rationale": "Variante calificada de reclamo. El calificador por frecuencia indica el motivo del reclamo.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "AgenciaBajoDesempeno",
+    "term_label": "agencia con bajo desempeño",
+    "definition": "Señal: recupero bajo y quejas altas. Tratamiento recomendado: retirar o reasignar cartera.",
+    "is_standard": false,
+    "standard_label": "agencia",
+    "synonyms": [
+      "agencia de bajo rendimiento"
+    ],
+    "rationale": "Variante calificada de agencia. El calificador bajo desempeño indica un estado de rendimiento.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "ModeloDrift",
+    "term_label": "modelo con drift",
+    "definition": "Señal: caída de lift o cambio de distribución. Tratamiento recomendado: recalibrar o retirar.",
+    "is_standard": false,
+    "standard_label": "modelo",
+    "synonyms": [
+      "modelo con cambio de distribución"
+    ],
+    "rationale": "Variante calificada de modelo. El calificador drift indica un cambio en el comportamiento del modelo.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "MigracionBanco",
+    "term_label": "migración de banco",
+    "definition": "Señal: cartera pasa a modelo corporativo. Tratamiento recomendado: operar paralelo y reconciliar.",
+    "is_standard": false,
+    "standard_label": "migración",
+    "synonyms": [
+      "migración de cartera"
+    ],
+    "rationale": "Variante calificada de migración. El calificador de banco indica el contexto específico de la migración.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "RutinaDiaria",
+    "term_label": "rutina diaria",
+    "definition": "Los equipos validan conciliación, pagos, incidentes y disponibilidad de campañas.",
+    "is_standard": false,
+    "standard_label": "rutina",
+    "synonyms": [
+      "rutina operativa diaria"
+    ],
+    "rationale": "Variante calificada de rutina. El calificador diaria indica la frecuencia de la rutina.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "RutinaSemanal",
+    "term_label": "rutina semanal",
+    "definition": "El Comité de Performance compara bancos, productos y segmentos. Analiza roll rates, recupero incremental, costo, reclamos, acuerdos y agencias.",
+    "is_standard": false,
+    "standard_label": "rutina",
+    "synonyms": [
+      "rutina operativa semanal"
+    ],
+    "rationale": "Variante calificada de rutina. El calificador semanal indica la frecuencia de la rutina.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "RutinaMensual",
+    "term_label": "rutina mensual",
+    "definition": "El Comité Ejecutivo revisa provisiones, pérdida, beneficio, presupuesto, modelos, riesgos y avance de integración.",
+    "is_standard": false,
+    "standard_label": "rutina",
+    "synonyms": [
+      "rutina operativa mensual"
+    ],
+    "rationale": "Variante calificada de rutina. El calificador mensual indica la frecuencia de la rutina.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  },
+  {
+    "term_id": "RutinaTrimestral",
+    "term_label": "rutina trimestral",
+    "definition": "Se revisan políticas, facultades, contratos, segmentaciones, semántica y roadmap.",
+    "is_standard": false,
+    "standard_label": "rutina",
+    "synonyms": [
+      "rutina operativa trimestral"
+    ],
+    "rationale": "Variante calificada de rutina. El calificador trimestral indica la frecuencia de la rutina.",
+    "review_status": "approved",
+    "extracted_at": "2026-07-28T17:15:17",
+    "source_file": "strategy.docx"
+  }
+]

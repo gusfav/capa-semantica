@@ -1,0 +1,5 @@
+customer_id,customer_name,customer_type,status
+1,Juan Perez,RESIDENTIAL,ACTIVE
+2,Empresa Norte,COMMERCIAL,ACTIVE
+3,Ana Gomez,RESIDENTIAL,ACTIVE
+4,Cliente Inactivo,RESIDENTIAL,INACTIVE
